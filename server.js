@@ -13,7 +13,23 @@ const MODEL = process.env.GEMINI_MODEL || 'models/gemini-3.5-transcribe-live';
 const LANGUAGE_CODES = (process.env.GEMINI_LANGUAGE_CODES || 'fa-IR,en-US')
   .split(',').map(value => value.trim()).filter(Boolean);
 const DEFAULT_CUSTOM_VOCABULARY = [
-  'Minecraft', 'stone', 'stone block', 'diamond', 'diamond ore', 'deepslate diamond ore', 'diamond block', 'grass block', 'short grass', 'tall grass', 'glass', 'cobblestone', 'dirt', 'sand', 'gravel', 'deepslate', 'redstone', 'iron ore', 'gold ore', 'coal ore', 'emerald ore', 'lapis lazuli', 'obsidian', 'netherrack', 'bedrock', 'ancient debris', 'netherite', 'bricks', 'clay', 'ice', 'snow block', 'sandstone', 'oak log', 'oak planks', 'copper ore', 'quartz block', 'basalt', 'glowstone', 'magma block', 'end stone', 'سنگ', 'استون', 'دایمند', 'دایموند', 'الماس', 'گرس', 'گراس', 'گلس', 'کابل استون', 'خاک', 'شن', 'آهن', 'طلا', 'زغال', 'زمرد', 'ریگ', 'چمن', 'علف', 'شیشه', 'قلوه سنگ', 'مس', 'کوارتز', 'بازالت', 'ماگما', 'گلو استون', 'یخ آبی', 'چوب', 'آجر', 'گرانیت', 'دیوریت', 'آندزیت', 'کلسیت', 'تاف', 'آمتیست', 'sang', 'khak', 'geras', 'gelas', 'kabeleston', 'daymond', 'ahan', 'tala', 'zoghal', 'kol', 'shen', 'riig', 'choob', 'derakht', 'barg', 'redston', 'zomorod', 'koartz', 'bazalt', 'glowstone', 'magma', 'endstone', 'soul sand', 'packed ice', 'blue ice', 'ajor'
+  'stone', 'dirt', 'grass block', 'sand', 'gravel', 'glass',
+  'cobblestone', 'tuff', 'polished tuff', 'tuff bricks', 'deepslate', 'diamond',
+  'diamond ore', 'deepslate diamond ore', 'diamond block', 'iron ore', 'gold ore', 'copper ore',
+  'coal ore', 'emerald ore', 'lapis lazuli', 'redstone ore', 'obsidian', 'netherrack',
+  'bedrock', 'bricks', 'clay', 'ice', 'blue ice', 'sandstone',
+  'basalt', 'magma block', 'end stone', 'mud', 'mud bricks', 'calcite',
+  'dripstone', 'soul sand', 'packed ice', 'سنگ', 'خاک', 'شن',
+  'ریگ', 'چمن', 'علف', 'شیشه', 'قلوه سنگ', 'تاف',
+  'تاف صیقلی', 'دایمند', 'دایموند', 'الماس', 'آهن', 'طلا',
+  'زغال', 'زمرد', 'لاپیس', 'رداستون', 'کوارتز', 'بازالت',
+  'ماگما', 'گلو استون', 'یخ آبی', 'چوب', 'آجر', 'گرانیت',
+  'دیوریت', 'آندزیت', 'کلسیت', 'گل', 'سنگ معدن', 'sang',
+  'sange', 'khak', 'khaak', 'shen', 'riig',
+  'chaman', 'alaf', 'shishe', 'taaf', 'toof', 'daymond',
+  'almas', 'ahan', 'tala', 'zoghal', 'zomorod', 'lapis',
+  'redstone', 'koartz', 'bazalt', 'choob', 'ajor', 'gel',
+  'yakh', 'barf'
 ];
 const CUSTOM_VOCABULARY = (process.env.GEMINI_CUSTOM_VOCABULARY || DEFAULT_CUSTOM_VOCABULARY.join('|'))
   .split('|').map(value => value.trim()).filter(Boolean).slice(0, 100); // best-practice cap for recognition bias
@@ -45,7 +61,7 @@ const ALIASES = loadAliases();
 
 
 function safeSend(ws, payload) {
-  if (ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify(payload));
+  if (ws && ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify(payload));
 }
 
 function timingSafeSecretMatch(headerValue) {
@@ -258,15 +274,18 @@ class PlayerVoiceSession {
     const now = Date.now();
     const displayText = String(text).replace(/[\r\n\t]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 280);
     if (displayText && (displayText !== this.lastTranscriptSent || isFinal)) {
-      safeSend(this.owner.pluginSocket, { type: 'transcript', text: displayText, final: Boolean(isFinal) });
+      safeSend(this.pluginSocket, { type: 'transcript', playerName: this.playerName, text: displayText, final: Boolean(isFinal) });
       this.lastTranscriptSent = isFinal ? '' : displayText;
     }
-    if (isFinal) {
-      const hash = crypto.createHash('sha1').update(normalized).digest('hex');
-      if (hash === this.lastFinalHash && now - this.lastFinalAt < 1600) return;
-      this.lastFinalHash = hash;
-      this.lastFinalAt = now;
-    }
+    // Interim hypotheses are display-only. Matching them caused transient ASR
+    // guesses (often 'stone') to trigger destructive changes before Gemini corrected
+    // the sentence. Only stable final transcriptions may trigger block changes.
+    if (!isFinal) return;
+
+    const hash = crypto.createHash('sha1').update(normalized).digest('hex');
+    if (hash === this.lastFinalHash && now - this.lastFinalAt < 1600) return;
+    this.lastFinalHash = hash;
+    this.lastFinalAt = now;
 
     const matches = findMatches(text, this.matcher);
     const freshMatches = matches.filter(material => !this.turnMatchedMaterials.has(material));
@@ -279,11 +298,10 @@ class PlayerVoiceSession {
       } else {
         console.log(`[match:${kind}] ${this.playerName}: ${freshMatches.join(', ')}`);
       }
-      safeSend(this.pluginSocket, { type: 'block_hit', materials: freshMatches });
+      safeSend(this.pluginSocket, { type: 'block_hit', playerName: this.playerName, playerId: this.playerId, transcript: displayText, materials: freshMatches });
     }
 
-    // Interim hypotheses can change while the player is still speaking.
-    // Keep deduplication through the final result, then allow the next utterance.
+    // Keep one trigger per Material during this final utterance, then reset for the next utterance.
     if (isFinal) {
       if (this.turnResetTimer) clearTimeout(this.turnResetTimer);
       this.turnResetTimer = setTimeout(() => {

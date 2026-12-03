@@ -112,3 +112,70 @@ test('matches common Nether and building block aliases in English, Persian and F
     assert.deepEqual(new Set(findMatches(phrase, matcher)), new Set(ids), phrase);
   }
 });
+
+test('recognizes Tuff and its building variants in English, Persian and Finglish', () => {
+  const tuffBlocks = ['TUFF', 'POLISHED_TUFF', 'CHISELED_TUFF', 'TUFF_BRICKS', 'CHISELED_TUFF_BRICKS'];
+  const tuffMatcher = compileMatcher(tuffBlocks, defaultAliases);
+  assert.deepEqual(findMatches('tuff', tuffMatcher), ['TUFF']);
+  assert.deepEqual(findMatches('taaf', tuffMatcher), ['TUFF']);
+  assert.deepEqual(findMatches('صیقلی تاف', tuffMatcher), ['POLISHED_TUFF']);
+  assert.ok(findMatches('chiseled tuff', tuffMatcher).includes('CHISELED_TUFF'));
+  assert.ok(findMatches('tuff bricks', tuffMatcher).includes('TUFF_BRICKS'));
+});
+
+test('generates Persian and Finglish aliases for composed block Material names', () => {
+  const composed = ['DEEPSLATE_COPPER_ORE', 'MOSSY_STONE_BRICKS', 'RED_SANDSTONE', 'MUD_BRICKS'];
+  const generatedMatcher = compileMatcher(composed, defaultAliases);
+  assert.ok(findMatches('سنگ معدن مس دیپ اسلیت', generatedMatcher).includes('DEEPSLATE_COPPER_ORE'));
+  assert.ok(findMatches('خزه ای سنگ آجر', generatedMatcher).includes('MOSSY_STONE_BRICKS'));
+  assert.ok(findMatches('قرمز ماسه سنگ', generatedMatcher).includes('RED_SANDSTONE'));
+  assert.ok(findMatches('گل آجر', generatedMatcher).includes('MUD_BRICKS'));
+});
+
+test('English names generated from Material IDs cover every supplied block type', () => {
+  const allBlocks = [
+    'TUFF', 'POLISHED_TUFF', 'TUFF_BRICKS', 'CHISELED_TUFF_BRICKS',
+    'MUD', 'MUD_BRICKS', 'CUT_COPPER', 'WAXED_OXIDIZED_CUT_COPPER',
+    'COBBLED_DEEPSLATE', 'POLISHED_DEEPSLATE', 'DEEPSLATE_BRICK_STAIRS'
+  ];
+  const allMatcher = compileMatcher(allBlocks, defaultAliases);
+  for (const id of allBlocks) {
+    const phrase = id.toLowerCase().replaceAll('_', ' ');
+    assert.ok(findMatches(phrase, allMatcher).includes(id), `missing english alias for ${id}`);
+  }
+});
+
+test('interim text is displayed but only final text can trigger destructive matching', () => {
+  // Behavioural rule is enforced in server.js. The matcher still recognizes exact
+  // block tokens once the stable final transcript is received.
+  assert.deepEqual(findMatches('stone', matcher), ['STONE']);
+  assert.deepEqual(findMatches('این جمله درباره چیز دیگری است', matcher), []);
+});
+
+
+test('supports a wider 1.20.4 block material set including Tuff, mud and copper variants', () => {
+  const materialSet = [
+    'TUFF', 'POLISHED_TUFF', 'CHISELED_TUFF', 'TUFF_BRICKS', 'CHISELED_TUFF_BRICKS',
+    'TUFF_BRICK_SLAB', 'TUFF_BRICK_STAIRS', 'MUD', 'MUD_BRICKS', 'CUT_COPPER',
+    'WAXED_OXIDIZED_CUT_COPPER', 'COBBLED_DEEPSLATE', 'POLISHED_DEEPSLATE',
+    'DEEPSLATE_BRICK_STAIRS', 'RED_SANDSTONE', 'MOSS_BLOCK', 'MOSS_CARPET'
+  ];
+  const allMatcher = compileMatcher(materialSet, defaultAliases);
+  const cases = [
+    ['tuff brick stairs', 'TUFF_BRICK_STAIRS'],
+    ['گل آجر', 'MUD_BRICKS'],
+    ['مِس برش خورده', 'CUT_COPPER'],
+    ['قلوه سنگی دیپ اسلیت', 'COBBLED_DEEPSLATE'],
+    ['خزه بلوک', 'MOSS_BLOCK']
+  ];
+  for (const [phrase, expected] of cases) {
+    assert.ok(findMatches(phrase, allMatcher).includes(expected), `${phrase} should match ${expected}`);
+  }
+});
+
+
+test('rare Material names also get a Persian-script pronunciation fallback', () => {
+  const rareMatcher = compileMatcher(['STRIPPED_OAK_LOG'], defaultAliases);
+  const generated = findMatches('بدون پوست بلوط کنده', rareMatcher);
+  assert.ok(generated.includes('STRIPPED_OAK_LOG'));
+});

@@ -1,7 +1,10 @@
-# تغییرات v0.3.0
+# تغییرات v0.4.0 — Railway
 
-- افزودن واژه‌نامه بزرگ‌تر فارسی و فینگلیش برای بلاک‌های رایج Minecraft.
-- تشخیص شکل‌های چسبیده و پسوندهای گفتاری مانند sangam، sangaro، khake و خاکارو، بدون fuzzy substring matching.
-- ارسال متن زنده و نهایی Gemini به پلاگین، حتی وقتی در متن نام بلاکی پیدا نشده باشد.
-- واژه‌نامه اختصاصی Gemini شامل شکل‌های رایج فینگلیش و تلفظ‌های بلاک‌ها.
-- ۱۳ تست خودکار تطبیق فارسی، فینگلیش، انگلیسی و موارد منفی.
+- رفع Crash قطعی `TypeError` در `PlayerVoiceSession.onTranscript` با استفاده از `this.pluginSocket` به‌جای فیلد ناموجود `this.owner`.
+- مقاوم‌سازی safeSend در برابر WebSocket خالی یا بسته.
+- نمایش interim transcript حفظ شد، اما حذف بلاک فقط با final transcript اجرا می‌شود تا حدس‌های موقت Gemini موجب حذف اشتباه نشوند.
+- ارسال speaker name، player id و transcript همراه رخداد block_hit.
+- ساخت خودکار alias انگلیسی برای تمام block Materialهایی که پلاگین از Paper ارسال می‌کند.
+- ساخت alias فارسی/فینگلیش ترکیبی از فرهنگ اجزای نام Material و گسترش Tuff/Mud/Copper/Deepslate.
+- متعادل‌سازی custom vocabulary برای کاهش bias روی Stone.
+- ۲۲ تست خودکار matcher.

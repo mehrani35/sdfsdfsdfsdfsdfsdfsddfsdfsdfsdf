@@ -132,7 +132,7 @@ export const defaultAliases = {
   "یخ فشرده": ["PACKED_ICE"], "packed ice": ["PACKED_ICE"], "یخ آبی": ["BLUE_ICE"], "blue ice": ["BLUE_ICE"],
   "گرانیت": ["GRANITE"], "granite": ["GRANITE"], "دیوریت": ["DIORITE"], "diorite": ["DIORITE"],
   "آندزیت": ["ANDESITE"], "andesite": ["ANDESITE"], "کلسیت": ["CALCITE"], "calcite": ["CALCITE"],
-  "تاف": ["TUFF"], "tuff": ["TUFF"], "دریپ استون": ["DRIPSTONE_BLOCK"], "dripstone": ["DRIPSTONE_BLOCK"],
+  "تاف": ["TUFF"], "توف": ["TUFF"], "tuff": ["TUFF"], "taaf": ["TUFF"], "toof": ["TUFF"], "tuf": ["TUFF"], "دریپ استون": ["DRIPSTONE_BLOCK"], "dripstone": ["DRIPSTONE_BLOCK"],
   "آمتیست": ["AMETHYST_BLOCK"], "amethyst": ["AMETHYST_BLOCK"],
   "استون بریک": ["STONE_BRICKS"], "سنگ آجری": ["STONE_BRICKS"], "stone bricks": ["STONE_BRICKS"],
   "ماوس استون بریک": ["MOSSY_STONE_BRICKS"], "mossy stone bricks": ["MOSSY_STONE_BRICKS"],
@@ -143,6 +143,222 @@ export const defaultAliases = {
   "پلانک": ["OAK_PLANKS"], "plank": ["OAK_PLANKS"], "planks": ["OAK_PLANKS"],
   "لاگ": ["OAK_LOG"], "log": ["OAK_LOG"], "logs": ["OAK_LOG"],
 };
+
+
+// Token vocabulary used to synthesize Persian and Finglish names for every
+// Bukkit block Material. Exact English Material identifiers are always
+// included separately, so uncommon blocks still have complete English coverage.
+const MATERIAL_PARTS = {
+  stone: { fa: 'سنگ', fi: 'sang' },
+  tuff: { fa: 'تاف', fi: 'taaf' },
+  polished: { fa: 'صیقلی', fi: 'sayghali' },
+  stripped: { fa: 'بدون پوست', fi: 'bedoone poost' },
+  chiseled: { fa: 'تراش خورده', fi: 'tarash khorde' },
+  deepslate: { fa: 'دیپ اسلیت', fi: 'dip eslate' },
+  deep: { fa: 'عمیق', fi: 'amigh' },
+  slate: { fa: 'اسلیت', fi: 'eslate' },
+  copper: { fa: 'مس', fi: 'mes' },
+  iron: { fa: 'آهن', fi: 'ahan' },
+  gold: { fa: 'طلا', fi: 'tala' },
+  diamond: { fa: 'الماس', fi: 'almas' },
+  emerald: { fa: 'زمرد', fi: 'zomorod' },
+  coal: { fa: 'زغال', fi: 'zoghal' },
+  lapis: { fa: 'لاپیس', fi: 'lapis' },
+  redstone: { fa: 'رداستون', fi: 'redstone' },
+  quartz: { fa: 'کوارتز', fi: 'koartz' },
+  amethyst: { fa: 'آمتیست', fi: 'amethyst' },
+  ore: { fa: 'سنگ معدن', fi: 'sang madan' },
+  block: { fa: 'بلوک', fi: 'block' },
+  bricks: { fa: 'آجر', fi: 'ajor' },
+  brick: { fa: 'آجر', fi: 'ajor' },
+  mossy: { fa: 'خزه ای', fi: 'khazei' },
+  cracked: { fa: 'ترک خورده', fi: 'tark khorde' },
+  slab: { fa: 'اسلب', fi: 'eslab' },
+  stairs: { fa: 'پله', fi: 'pele' },
+  wall: { fa: 'دیوار', fi: 'divar' },
+  fence: { fa: 'حصار', fi: 'hesar' },
+  gate: { fa: 'دروازه', fi: 'darvaze' },
+  door: { fa: 'در', fi: 'dar' },
+  trapdoor: { fa: 'دریچه', fi: 'dariche' },
+  button: { fa: 'دکمه', fi: 'dokme' },
+  pressure: { fa: 'فشاری', fi: 'feshari' },
+  plate: { fa: 'صفحه', fi: 'safhe' },
+  stairs: { fa: 'پله', fi: 'pele' },
+  sand: { fa: 'شن', fi: 'shen' },
+  sandstone: { fa: 'ماسه سنگ', fi: 'masesang' },
+  red: { fa: 'قرمز', fi: 'ghermez' },
+  blue: { fa: 'آبی', fi: 'abi' },
+  green: { fa: 'سبز', fi: 'sabz' },
+  yellow: { fa: 'زرد', fi: 'zard' },
+  white: { fa: 'سفید', fi: 'sefid' },
+  black: { fa: 'سیاه', fi: 'siah' },
+  orange: { fa: 'نارنجی', fi: 'narengi' },
+  purple: { fa: 'بنفش', fi: 'banafsh' },
+  pink: { fa: 'صورتی', fi: 'soorati' },
+  gray: { fa: 'خاکستری', fi: 'khakestari' },
+  grey: { fa: 'خاکستری', fi: 'khakestari' },
+  light: { fa: 'روشن', fi: 'roshan' },
+  dark: { fa: 'تیره', fi: 'tire' },
+  oak: { fa: 'بلوط', fi: 'baloot' },
+  spruce: { fa: 'کاج', fi: 'kaj' },
+  birch: { fa: 'غان', fi: 'ghan' },
+  jungle: { fa: 'جنگلی', fi: 'jangali' },
+  acacia: { fa: 'اقاقیا', fi: 'aghaqia' },
+  dark: { fa: 'تیره', fi: 'tire' },
+  mangrove: { fa: 'مانگرو', fi: 'mangrove' },
+  cherry: { fa: 'شکوفه', fi: 'shokufe' },
+  bamboo: { fa: 'بامبو', fi: 'bamboo' },
+  planks: { fa: 'تخته', fi: 'takhte' },
+  log: { fa: 'کنده', fi: 'kande' },
+  wood: { fa: 'چوب', fi: 'choob' },
+  leaves: { fa: 'برگ', fi: 'barg' },
+  leaf: { fa: 'برگ', fi: 'barg' },
+  grass: { fa: 'چمن', fi: 'chaman' },
+  dirt: { fa: 'خاک', fi: 'khak' },
+  coarse: { fa: 'زبر', fi: 'zebr' },
+  rooted: { fa: 'ریشه دار', fi: 'rishe dar' },
+  gravel: { fa: 'ریگ', fi: 'riig' },
+  clay: { fa: 'رس', fi: 'res' },
+  mud: { fa: 'گل', fi: 'gel' },
+  cobbled: { fa: 'قلوه سنگی', fi: 'gholoo sangi' },
+  calcite: { fa: 'کلسیت', fi: 'calcite' },
+  dripstone: { fa: 'دریپ استون', fi: 'dripstone' },
+  pointed: { fa: 'نوک تیز', fi: 'nok tiz' },
+  hanging: { fa: 'آویزان', fi: 'avizan' },
+  big: { fa: 'بزرگ', fi: 'bozorg' },
+  small: { fa: 'کوچک', fi: 'koochak' },
+  reinforced: { fa: 'تقویت شده', fi: 'taghviat shode' },
+  deepslate: { fa: 'دیپ اسلیت', fi: 'dip eslate' },
+  glass: { fa: 'شیشه', fi: 'shishe' },
+  pane: { fa: 'شیشه نازک', fi: 'shishe nazok' },
+  wool: { fa: 'پشم', fi: 'pashm' },
+  carpet: { fa: 'فرش', fi: 'farsh' },
+  concrete: { fa: 'بتن', fi: 'beton' },
+  terracotta: { fa: 'سفال', fi: 'sofal' },
+  glazed: { fa: 'لعاب دار', fi: 'labdar' },
+  powder: { fa: 'پودر', fi: 'powder' },
+  ice: { fa: 'یخ', fi: 'yakh' },
+  packed: { fa: 'فشرده', fi: 'feshorde' },
+  snow: { fa: 'برف', fi: 'barf' },
+  water: { fa: 'آب', fi: 'aab' },
+  lava: { fa: 'لاوا', fi: 'lava' },
+  obsidian: { fa: 'ابسیدین', fi: 'obsidian' },
+  basalt: { fa: 'بازالت', fi: 'bazalt' },
+  netherrack: { fa: 'نترک', fi: 'netherrack' },
+  nether: { fa: 'نذر', fi: 'nether' },
+  end: { fa: 'اند', fi: 'end' },
+  soul: { fa: 'روح', fi: 'rooh' },
+  magma: { fa: 'ماگما', fi: 'magma' },
+  glowstone: { fa: 'گلو استون', fi: 'glowstone' },
+  torch: { fa: 'مشعل', fi: 'mashal' },
+  lantern: { fa: 'فانوس', fi: 'fanoos' },
+  sea: { fa: 'دریا', fi: 'darya' },
+  prismarine: { fa: 'پریزمارین', fi: 'prismarine' },
+  coral: { fa: 'مرجان', fi: 'marjan' },
+  sponge: { fa: 'اسفنج', fi: 'esfenj' },
+  hay: { fa: 'کاه', fi: 'kah' },
+  moss: { fa: 'خزه', fi: 'khazeh' },
+  pumpkin: { fa: 'کدو', fi: 'kadoo' },
+  melon: { fa: 'خربزه', fi: 'kharboze' },
+  cactus: { fa: 'کاکتوس', fi: 'kaktus' },
+  flower: { fa: 'گل', fi: 'gol' },
+  azalea: { fa: 'آزالیا', fi: 'azalia' },
+  root: { fa: 'ریشه', fi: 'rishe' },
+  stem: { fa: 'ساقه', fi: 'saghe' },
+  wart: { fa: 'قارچ', fi: 'gharch' },
+  mushroom: { fa: 'قارچ', fi: 'gharch' },
+  bookshelf: { fa: 'قفسه کتاب', fi: 'ghafase ketab' },
+  book: { fa: 'کتاب', fi: 'ketab' },
+  chest: { fa: 'صندوق', fi: 'sandogh' },
+  barrel: { fa: 'بشکه', fi: 'boshe' },
+  furnace: { fa: 'کوره', fi: 'koore' },
+  crafting: { fa: 'ساخت', fi: 'sakht' },
+  table: { fa: 'میز', fi: 'miz' },
+  anvil: { fa: 'سندان', fi: 'sandan' },
+  cauldron: { fa: 'دیگ', fi: 'dig' },
+  beacon: { fa: 'بیکن', fi: 'bikon' },
+  bed: { fa: 'تخت', fi: 'takht' },
+  bell: { fa: 'زنگ', fi: 'zang' },
+  banner: { fa: 'پرچم', fi: 'parcham' },
+  candle: { fa: 'شمع', fi: 'sham' },
+  chain: { fa: 'زنجیر', fi: 'zanjir' },
+  copper: { fa: 'مس', fi: 'mes' },
+  cut: { fa: 'برش خورده', fi: 'boresh khorde' },
+  oxidized: { fa: 'اکسید شده', fi: 'oxide shode' },
+  weathered: { fa: 'هوازده', fi: 'havazade' },
+  waxed: { fa: 'مومی', fi: 'moomi' },
+  lightning: { fa: 'صاعقه', fi: 'saeghe' },
+};
+
+function addAlias(target, phrase, material) {
+  const key = normalizeText(phrase);
+  if (!key) return;
+  const current = target[key] || (target[key] = []);
+  if (!current.includes(material)) current.push(material);
+}
+
+function transliterateEnglishToPersian(phrase) {
+  const digraphs = [
+    ['sh', 'ش'], ['ch', 'چ'], ['zh', 'ژ'], ['kh', 'خ'], ['gh', 'غ'],
+    ['ph', 'ف'], ['th', 'ت'], ['oo', 'و'], ['ee', 'ی'], ['ea', 'ی'],
+    ['ai', 'ای'], ['ay', 'ای'], ['ow', 'او'], ['ou', 'او'], ['ck', 'ک']
+  ];
+  const letters = {
+    a: 'ا', b: 'ب', c: 'ک', d: 'د', e: 'ه', f: 'ف', g: 'گ', h: 'ه',
+    i: 'ی', j: 'ج', k: 'ک', l: 'ل', m: 'م', n: 'ن', o: 'ا', p: 'پ',
+    q: 'ک', r: 'ر', s: 'س', t: 'ت', u: 'او', v: 'و', w: 'و', x: 'کس',
+    y: 'ی', z: 'ز'
+  };
+  const words = String(phrase || '').toLowerCase().split(/[^a-z]+/).filter(Boolean);
+  return words.map(word => {
+    let output = '';
+    for (let index = 0; index < word.length;) {
+      const pair = word.slice(index, index + 2);
+      const found = digraphs.find(([source]) => source === pair);
+      if (found) {
+        output += found[1];
+        index += 2;
+      } else {
+        output += letters[word[index]] || '';
+        index += 1;
+      }
+    }
+    return output;
+  }).join(' ');
+}
+
+function generateMaterialAliases(materials) {
+  const generated = Object.create(null);
+  for (const material of materials) {
+    const parts = material.toLowerCase().split('_');
+    const english = parts.join(' ');
+    if (parts.length === 1) {
+      if (MATERIAL_PARTS[parts[0]]) {
+        addAlias(generated, MATERIAL_PARTS[parts[0]].fa, material);
+        addAlias(generated, MATERIAL_PARTS[parts[0]].fi, material);
+      } else {
+        addAlias(generated, transliterateEnglishToPersian(english), material);
+      }
+      continue;
+    }
+    addAlias(generated, english, material);
+    addAlias(generated, parts.join(''), material);
+
+    // Ensure every remaining Paper block Material also has a Persian-script
+    // pronunciation fallback, even when its exact translation is not in the
+    // hand-curated Minecraft vocabulary table yet.
+    addAlias(generated, transliterateEnglishToPersian(english), material);
+
+    if (!parts.every(part => MATERIAL_PARTS[part])) continue;
+    const faParts = parts.map(part => MATERIAL_PARTS[part].fa);
+    const fiParts = parts.map(part => MATERIAL_PARTS[part].fi);
+    addAlias(generated, faParts.join(' '), material);
+    addAlias(generated, faParts.slice().reverse().join(' '), material);
+    addAlias(generated, fiParts.join(' '), material);
+    addAlias(generated, fiParts.slice().reverse().join(' '), material);
+  }
+  return generated;
+}
 
 export function normalizeText(value) {
   return String(value || '')
@@ -171,7 +387,8 @@ export function compileMatcher(materials, aliases = defaultAliases) {
     entries.push({ phrase, ids: [material], group: false });
   }
 
-  for (const [alias, ids] of Object.entries(aliases)) {
+  const allAliases = { ...generateMaterialAliases([...allowed]), ...aliases };
+  for (const [alias, ids] of Object.entries(allAliases)) {
     const phrase = normalizeText(alias);
     if (!phrase) continue;
     const group = ids.includes('*DIAMOND_FAMILY*');

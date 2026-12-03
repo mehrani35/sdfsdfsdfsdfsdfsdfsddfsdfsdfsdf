@@ -1,27 +1,35 @@
-# ChunkVoice AI v0.3.0 — سرویس Railway
+# ChunkVoice AI v0.4.0 — سرویس AI روی Railway
 
-این سرویس صدای هر بازیکنِ رضایت‌داده را از پلاگین Paper دریافت می‌کند، با Gemini Live به متن زنده تبدیل می‌کند، متن را به پلاگین برمی‌گرداند تا در BossBar نمایش داده شود و نام بلاک‌ها را با واژه‌نامه فارسی/فینگلیش/انگلیسی تطبیق می‌دهد.
+## اصلاح مهم خطای نسخه 0.3.0
 
-## تغییرات v0.3.0
+در نسخه قبلی، `PlayerVoiceSession.onTranscript()` به `this.owner.pluginSocket` دسترسی داشت، در حالی که `PlayerVoiceSession` فیلد `pluginSocket` دارد و اصلاً `owner` ندارد. همین باعث `TypeError` و Crash شدن Node بعد از اولین متن Gemini می‌شد. در v0.4.0 این ارجاع اصلاح شده و `safeSend` نیز برای WebSocket بسته/خالی مقاوم‌تر است.
 
-- متن‌های موقت و نهایی به‌صورت پیام `transcript` به پلاگین برگردانده می‌شوند؛ بنابراین BossBar حتی مکالمه‌هایی را که نام بلاک ندارند نشان می‌دهد.
-- واژه‌نامه سفارشی Gemini به ۱۰۰ عبارت منتخب و متعادل محدود شده تا اسم Stone نسبت به بقیه اصطلاحات بیش از حد وزن نگیرد. خود matcher همچنان aliasهای بیشتری از این فهرست را می‌شناسد.
-- واژه‌نامه فینگلیش برای واژه‌های رایج Minecraft بزرگ‌تر شده است: `sang/sange/sangam/sangaro`، `khak/khaak/khake/khako`، `geras/gras`، `gelas`، `kabeleston`، `daymond/daimond` و موارد دیگر.
-- پسوندهای رایج فارسی و فینگلیش وقتی ریشهٔ واژه دقیقاً در واژه‌نامه باشد، نرمال می‌شوند؛ تطبیق زیررشته‌ای آزاد انجام نمی‌شود.
-- ۱۳ تست خودکار برای تطبیق واژگان و جلوگیری از مثبت کاذب اضافه شده است.
+## تغییرات v0.4.0
+
+- رفع Crash مربوط به `this.owner.pluginSocket`.
+- متن‌های interim همچنان برای نمایش زنده ارسال می‌شوند، اما فقط متن نهایی Gemini می‌تواند عملیات حذف بلاک را فعال کند؛ این کار جلوی حذف ناشی از حدس موقت ASR مثل تبدیل اشتباه یک تکه جمله به `stone` را می‌گیرد.
+- ارسال نام بازیکن و متن جمله همراه رخداد `block_hit`.
+- شناسایی تمام Materialهای بلاکی‌ای که پلاگین Paper 1.20.4 به Gateway می‌فرستد: نام انگلیسی هر Material به‌صورت خودکار از شناسه Bukkit ساخته می‌شود.
+- تولید alias فارسی و فینگلیش برای ترکیب‌هایی که اجزای آن‌ها در فرهنگ داخلی وجود دارد، همراه aliasهای دستی در `block-aliases.json`.
+- پوشش اضافه برای Tuff، Polished Tuff، Chiseled Tuff، Tuff Bricks، Mud، Mud Bricks، انواع Copper و Deepslate.
+- واژه‌نامه Gemini متعادل‌تر شده تا بیش از حد روی Stone متمرکز نباشد.
+- ۲۲ تست matcher برای انگلیسی، فارسی، فینگلیش، Tuff و نمونه‌های منفی.
 
 ## Deploy روی Railway
 
-1. محتوای این پوشه را در Repository سرویس Railway جایگزین کن و Push بزن.
-2. Railway باید `npm start` را اجرا کند.
-3. در Railway → Variables این متغیرها را تنظیم کن (کلیدهای فعلی را حفظ کن):
+1. فایل ZIP را Extract کن.
+2. محتویات پوشه `ChunkVoiceAI-Railway-v0.4.0` را جایگزین سورس Repository متصل به Railway کن.
+3. Commit و Push انجام بده تا Railway Deploy کند.
+4. متغیرهای فعلی را حفظ کن:
 
 ```env
-PLUGIN_SHARED_SECRET=یک_رمز_تصادفی_قوی
-GEMINI_API_KEY_1=کلید_اول
-GEMINI_API_KEY_2=کلید_دوم
-GEMINI_API_KEY_3=کلید_سوم
-GEMINI_API_KEY_4=کلید_چهارم
+PORT=8080
+WS_PATH=/voice
+PLUGIN_SHARED_SECRET=همان_رمز_مشترک_فعلی
+GEMINI_API_KEY_1=
+GEMINI_API_KEY_2=
+GEMINI_API_KEY_3=
+GEMINI_API_KEY_4=
 GEMINI_MODEL=models/gemini-3.5-transcribe-live
 GEMINI_LANGUAGE_CODES=fa-IR,en-US
 GEMINI_VAD_SILENCE_MS=280
@@ -29,18 +37,9 @@ MAX_VOICE_SESSIONS=12
 LOG_TRANSCRIPTS=false
 ```
 
-`PLUGIN_SHARED_SECRET` باید با `gateway-token` در فایل config پلاگین برابر باشد. کلیدها و رمز را داخل Repository عمومی نگذار.
+کلیدهای Gemini و `PLUGIN_SHARED_SECRET` را در چت یا Repository عمومی قرار نده.
 
-4. پس از Deploy، Health check را باز کن: `https://YOUR-RAILWAY-DOMAIN/health`
-5. مطمئن شو سرویس Ready است و سپس روی سرور Paper `/chunkvoice on` را اجرا کن.
-
-## فینگلیش و واژه‌نامه
-
-Matcher فقط با مرز کلمه و عبارت کار می‌کند. پسوندهای شناخته‌شده فقط وقتی حذف می‌شوند که ریشه دقیقاً در واژه‌نامه وجود داشته باشد؛ برای نمونه `sangaro` به `sang` و `khake` به `khak` برمی‌گردد، اما `sangin` نباید Stone شناخته شود.
-
-فهرست را می‌توان در `block-aliases.json` توسعه داد. توجه کن که `block-aliases.json` برای تطبیق محلی استفاده می‌شود و مستقل از واژه‌نامه ۱۰۰ عبارتی Gemini است؛ بنابراین حتی aliasهایی که در custom vocabulary نیستند، پس از رونویسی متن توسط matcher بررسی می‌شوند. هر کلید، یک شکل گفتاری است و مقدار آن فهرست شناسه‌های Material در Minecraft 1.20.4 است. برای Diamond از `*DIAMOND_FAMILY*` استفاده شده است تا تمام Materialهایی که نامشان DIAMOND دارد هدف بگیرند.
-
-## تست محلی
+## تست محلی Gateway
 
 با Node.js 20 یا جدیدتر:
 
@@ -50,10 +49,19 @@ npm test
 npm start
 ```
 
-## نکات مهم
+## افزودن نام فارسی یا فینگلیش یک بلاک خاص
 
-- هر بازیکن نشست مستقل دارد؛ فقط صدای بازیکنِ consented پردازش می‌شود.
-- متن زنده برای نمایش در BossBar به همان پلاگین برگردانده می‌شود؛ در این پروژه متن در دیتابیس ذخیره نمی‌شود.
-- `LOG_TRANSCRIPTS=false` متن کامل را در لاگ Railway چاپ نمی‌کند.
-- دقت تبدیل گفتار فینگلیش وابسته به ASR است. واژه‌نامه، spelling variationهای متداول را پوشش می‌دهد ولی اگر خود Gemini کلمه را کاملاً غلط بشنود، BossBar متن شنیده‌شده را آشکار می‌کند تا alias درست اضافه شود.
-- چهار API Key در یک پروژه سهمیه پروژه را چهار برابر نمی‌کنند.
+فایل `block-aliases.json` را ویرایش کن. قالب آن یک JSON object است که کلید، شکل گفتاری و مقدار، شناسه Materialهای Bukkit است. نمونه:
+
+```json
+{
+  "اسم فارسی یا فینگلیش": ["TUFF"],
+  "شکل گفتاری دیگر": ["POLISHED_TUFF", "TUFF_BRICKS"]
+}
+```
+
+شناسه‌ها باید دقیقاً نام Material در Bukkit باشند. نام انگلیسی تمام Materialهای بلاکی بدون این فایل هم به‌صورت خودکار پوشش داده می‌شود.
+
+## محدودیت دقت گفتار
+
+تشخیص گفتار فارسی/فینگلیش به خروجی Gemini وابسته است. واژه‌نامه و matcher، متن تشخیص‌داده‌شده را به Material تبدیل می‌کنند؛ آن‌ها نمی‌توانند اشتباه خود مدل گفتار را به‌طور قطعی اصلاح کنند. در v0.4.0 فقط متن نهایی برای حذف استفاده می‌شود تا حدس‌های موقت سبب حذف اشتباه نشوند.
