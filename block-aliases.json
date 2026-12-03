@@ -126,5 +126,532 @@
   ],
   "درت": [
     "DIRT"
+  ],
+  "سنگو": [
+    "STONE"
+  ],
+  "سنگه": [
+    "STONE"
+  ],
+  "سنگا": [
+    "STONE"
+  ],
+  "سنگها": [
+    "STONE"
+  ],
+  "سنگ ها": [
+    "STONE"
+  ],
+  "سنگارو": [
+    "STONE"
+  ],
+  "سنگ رو": [
+    "STONE"
+  ],
+  "سنگرا": [
+    "STONE"
+  ],
+  "sange": [
+    "STONE"
+  ],
+  "sangam": [
+    "STONE"
+  ],
+  "sangaro": [
+    "STONE"
+  ],
+  "sang ro": [
+    "STONE"
+  ],
+  "sangha": [
+    "STONE"
+  ],
+  "ston": [
+    "STONE"
+  ],
+  "stoon": [
+    "STONE"
+  ],
+  "astoon": [
+    "STONE"
+  ],
+  "خاکو": [
+    "DIRT"
+  ],
+  "خاکه": [
+    "DIRT"
+  ],
+  "خاکا": [
+    "DIRT"
+  ],
+  "خاکها": [
+    "DIRT"
+  ],
+  "خاک ها": [
+    "DIRT"
+  ],
+  "خاکارو": [
+    "DIRT"
+  ],
+  "خاک رو": [
+    "DIRT"
+  ],
+  "khak": [
+    "DIRT"
+  ],
+  "khaak": [
+    "DIRT"
+  ],
+  "khake": [
+    "DIRT"
+  ],
+  "khako": [
+    "DIRT"
+  ],
+  "khakaro": [
+    "DIRT"
+  ],
+  "khak ro": [
+    "DIRT"
+  ],
+  "geras": [
+    "GRASS_BLOCK",
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "gras": [
+    "GRASS_BLOCK",
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "chaman": [
+    "GRASS_BLOCK",
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "alaf": [
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "gelas": [
+    "GLASS"
+  ],
+  "gelaas": [
+    "GLASS"
+  ],
+  "shishe": [
+    "GLASS"
+  ],
+  "shisheh": [
+    "GLASS"
+  ],
+  "کابلی استون": [
+    "COBBLESTONE"
+  ],
+  "kabeleston": [
+    "COBBLESTONE"
+  ],
+  "kabliston": [
+    "COBBLESTONE"
+  ],
+  "kobleston": [
+    "COBBLESTONE"
+  ],
+  "cobelstone": [
+    "COBBLESTONE"
+  ],
+  "kobblestone": [
+    "COBBLESTONE"
+  ],
+  "daymond": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "daimond": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "daimand": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "deymond": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "daymand": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "اهن": [
+    "IRON_ORE",
+    "DEEPSLATE_IRON_ORE",
+    "IRON_BLOCK",
+    "RAW_IRON_BLOCK"
+  ],
+  "ahan": [
+    "IRON_ORE",
+    "DEEPSLATE_IRON_ORE",
+    "IRON_BLOCK",
+    "RAW_IRON_BLOCK"
+  ],
+  "ahen": [
+    "IRON_ORE",
+    "DEEPSLATE_IRON_ORE",
+    "IRON_BLOCK",
+    "RAW_IRON_BLOCK"
+  ],
+  "ayron": [
+    "IRON_ORE",
+    "DEEPSLATE_IRON_ORE",
+    "IRON_BLOCK",
+    "RAW_IRON_BLOCK"
+  ],
+  "tala": [
+    "GOLD_ORE",
+    "DEEPSLATE_GOLD_ORE",
+    "GOLD_BLOCK",
+    "RAW_GOLD_BLOCK"
+  ],
+  "zoghal": [
+    "COAL_ORE",
+    "DEEPSLATE_COAL_ORE",
+    "COAL_BLOCK"
+  ],
+  "kol": [
+    "COAL_ORE",
+    "DEEPSLATE_COAL_ORE",
+    "COAL_BLOCK"
+  ],
+  "kool": [
+    "COAL_ORE",
+    "DEEPSLATE_COAL_ORE",
+    "COAL_BLOCK"
+  ],
+  "shen": [
+    "SAND"
+  ],
+  "sand": [
+    "SAND"
+  ],
+  "ریگ": [
+    "GRAVEL"
+  ],
+  "rig": [
+    "GRAVEL"
+  ],
+  "riig": [
+    "GRAVEL"
+  ],
+  "zomorod": [
+    "EMERALD_ORE",
+    "DEEPSLATE_EMERALD_ORE",
+    "EMERALD_BLOCK"
+  ],
+  "redston": [
+    "REDSTONE_ORE",
+    "DEEPSLATE_REDSTONE_ORE",
+    "REDSTONE_BLOCK"
+  ],
+  "red ston": [
+    "REDSTONE_ORE",
+    "DEEPSLATE_REDSTONE_ORE",
+    "REDSTONE_BLOCK"
+  ],
+  "dip slate": [
+    "DEEPSLATE"
+  ],
+  "deep slate": [
+    "DEEPSLATE"
+  ],
+  "آجر": [
+    "BRICKS"
+  ],
+  "ajor": [
+    "BRICKS"
+  ],
+  "خاک رس": [
+    "CLAY"
+  ],
+  "gel": [
+    "CLAY"
+  ],
+  "گل رس": [
+    "CLAY"
+  ],
+  "چوب": [
+    "OAK_LOG",
+    "OAK_PLANKS"
+  ],
+  "choob": [
+    "OAK_LOG",
+    "OAK_PLANKS"
+  ],
+  "درخت": [
+    "OAK_LOG"
+  ],
+  "derakht": [
+    "OAK_LOG"
+  ],
+  "برگ": [
+    "OAK_LEAVES"
+  ],
+  "barg": [
+    "OAK_LEAVES"
+  ],
+  "estoon": [
+    "STONE"
+  ],
+  "khakha": [
+    "DIRT"
+  ],
+  "khaka": [
+    "DIRT"
+  ],
+  "ذغال": [
+    "COAL_ORE",
+    "DEEPSLATE_COAL_ORE",
+    "COAL_BLOCK"
+  ],
+  "ماسه": [
+    "SAND"
+  ],
+  "سنگ عمیق": [
+    "DEEPSLATE"
+  ],
+  "یخ": [
+    "ICE"
+  ],
+  "yakh": [
+    "ICE"
+  ],
+  "برف": [
+    "SNOW_BLOCK"
+  ],
+  "barf": [
+    "SNOW_BLOCK"
+  ],
+  "مس": [
+    "COPPER_ORE",
+    "DEEPSLATE_COPPER_ORE",
+    "COPPER_BLOCK",
+    "RAW_COPPER_BLOCK"
+  ],
+  "mes": [
+    "COPPER_ORE",
+    "DEEPSLATE_COPPER_ORE",
+    "COPPER_BLOCK",
+    "RAW_COPPER_BLOCK"
+  ],
+  "copper": [
+    "COPPER_ORE",
+    "DEEPSLATE_COPPER_ORE",
+    "COPPER_BLOCK",
+    "RAW_COPPER_BLOCK"
+  ],
+  "koper": [
+    "COPPER_ORE",
+    "DEEPSLATE_COPPER_ORE",
+    "COPPER_BLOCK",
+    "RAW_COPPER_BLOCK"
+  ],
+  "کوارتز": [
+    "NETHER_QUARTZ_ORE",
+    "QUARTZ_BLOCK"
+  ],
+  "koartz": [
+    "NETHER_QUARTZ_ORE",
+    "QUARTZ_BLOCK"
+  ],
+  "quartz": [
+    "NETHER_QUARTZ_ORE",
+    "QUARTZ_BLOCK"
+  ],
+  "بازالت": [
+    "BASALT",
+    "POLISHED_BASALT"
+  ],
+  "bazalt": [
+    "BASALT",
+    "POLISHED_BASALT"
+  ],
+  "basalt": [
+    "BASALT",
+    "POLISHED_BASALT"
+  ],
+  "گلو استون": [
+    "GLOWSTONE"
+  ],
+  "glowstone": [
+    "GLOWSTONE"
+  ],
+  "glow ston": [
+    "GLOWSTONE"
+  ],
+  "ماگما": [
+    "MAGMA_BLOCK"
+  ],
+  "magma": [
+    "MAGMA_BLOCK"
+  ],
+  "مگما": [
+    "MAGMA_BLOCK"
+  ],
+  "سنگ پایان": [
+    "END_STONE"
+  ],
+  "اند استون": [
+    "END_STONE"
+  ],
+  "end stone": [
+    "END_STONE"
+  ],
+  "endstone": [
+    "END_STONE"
+  ],
+  "سول سند": [
+    "SOUL_SAND"
+  ],
+  "soul sand": [
+    "SOUL_SAND"
+  ],
+  "سول سويل": [
+    "SOUL_SOIL"
+  ],
+  "soul soil": [
+    "SOUL_SOIL"
+  ],
+  "یخ فشرده": [
+    "PACKED_ICE"
+  ],
+  "packed ice": [
+    "PACKED_ICE"
+  ],
+  "یخ آبی": [
+    "BLUE_ICE"
+  ],
+  "blue ice": [
+    "BLUE_ICE"
+  ],
+  "گرانیت": [
+    "GRANITE"
+  ],
+  "granite": [
+    "GRANITE"
+  ],
+  "geranit": [
+    "GRANITE"
+  ],
+  "دیوریت": [
+    "DIORITE"
+  ],
+  "diorite": [
+    "DIORITE"
+  ],
+  "diyorit": [
+    "DIORITE"
+  ],
+  "آندزیت": [
+    "ANDESITE"
+  ],
+  "andesite": [
+    "ANDESITE"
+  ],
+  "andezit": [
+    "ANDESITE"
+  ],
+  "کلسیت": [
+    "CALCITE"
+  ],
+  "calcite": [
+    "CALCITE"
+  ],
+  "kalcit": [
+    "CALCITE"
+  ],
+  "تاف": [
+    "TUFF"
+  ],
+  "tuff": [
+    "TUFF"
+  ],
+  "toof": [
+    "TUFF"
+  ],
+  "دریپ استون": [
+    "DRIPSTONE_BLOCK"
+  ],
+  "dripstone": [
+    "DRIPSTONE_BLOCK"
+  ],
+  "drip stone": [
+    "DRIPSTONE_BLOCK"
+  ],
+  "آمتیست": [
+    "AMETHYST_BLOCK"
+  ],
+  "amethyst": [
+    "AMETHYST_BLOCK"
+  ],
+  "ametist": [
+    "AMETHYST_BLOCK"
+  ],
+  "استون بریک": [
+    "STONE_BRICKS"
+  ],
+  "stone bricks": [
+    "STONE_BRICKS"
+  ],
+  "سنگ آجری": [
+    "STONE_BRICKS"
+  ],
+  "ماس استون بریک": [
+    "MOSSY_STONE_BRICKS"
+  ],
+  "mossy stone bricks": [
+    "MOSSY_STONE_BRICKS"
+  ],
+  "کراکند استون بریک": [
+    "CRACKED_STONE_BRICKS"
+  ],
+  "cracked stone bricks": [
+    "CRACKED_STONE_BRICKS"
+  ],
+  "نتر بریک": [
+    "NETHER_BRICKS"
+  ],
+  "nether bricks": [
+    "NETHER_BRICKS"
+  ],
+  "آجر ندر": [
+    "NETHER_BRICKS"
+  ],
+  "رد نتر بریک": [
+    "RED_NETHER_BRICKS"
+  ],
+  "red nether bricks": [
+    "RED_NETHER_BRICKS"
+  ],
+  "برگ درخت": [
+    "OAK_LEAVES"
+  ],
+  "leaf": [
+    "OAK_LEAVES"
+  ],
+  "leaves": [
+    "OAK_LEAVES"
+  ],
+  "پلانک": [
+    "OAK_PLANKS"
+  ],
+  "plank": [
+    "OAK_PLANKS"
+  ],
+  "planks": [
+    "OAK_PLANKS"
+  ],
+  "لاگ": [
+    "OAK_LOG"
+  ],
+  "log": [
+    "OAK_LOG"
+  ],
+  "logs": [
+    "OAK_LOG"
   ]
 }

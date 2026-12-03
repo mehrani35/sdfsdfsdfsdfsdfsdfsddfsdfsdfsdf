@@ -13,15 +13,10 @@ const MODEL = process.env.GEMINI_MODEL || 'models/gemini-3.5-transcribe-live';
 const LANGUAGE_CODES = (process.env.GEMINI_LANGUAGE_CODES || 'fa-IR,en-US')
   .split(',').map(value => value.trim()).filter(Boolean);
 const DEFAULT_CUSTOM_VOCABULARY = [
-  'Minecraft', 'stone', 'stone block', 'diamond', 'diamond ore', 'deepslate diamond ore',
-  'diamond block', 'grass block', 'short grass', 'tall grass', 'glass', 'cobblestone',
-  'dirt', 'sand', 'gravel', 'deepslate', 'redstone', 'iron ore', 'gold ore', 'coal ore',
-  'emerald ore', 'lapis lazuli', 'obsidian', 'netherrack', 'bedrock', 'ancient debris',
-  'netherite', 'سنگ', 'استون', 'دایمند', 'دایموند', 'الماس', 'گرس', 'گراس', 'گلس',
-  'کابل استون', 'خاک', 'شن', 'آهن', 'طلا', 'زغال', 'زمرد'
+  'Minecraft', 'stone', 'stone block', 'diamond', 'diamond ore', 'deepslate diamond ore', 'diamond block', 'grass block', 'short grass', 'tall grass', 'glass', 'cobblestone', 'dirt', 'sand', 'gravel', 'deepslate', 'redstone', 'iron ore', 'gold ore', 'coal ore', 'emerald ore', 'lapis lazuli', 'obsidian', 'netherrack', 'bedrock', 'ancient debris', 'netherite', 'bricks', 'clay', 'ice', 'snow block', 'sandstone', 'oak log', 'oak planks', 'copper ore', 'quartz block', 'basalt', 'glowstone', 'magma block', 'end stone', 'سنگ', 'استون', 'دایمند', 'دایموند', 'الماس', 'گرس', 'گراس', 'گلس', 'کابل استون', 'خاک', 'شن', 'آهن', 'طلا', 'زغال', 'زمرد', 'ریگ', 'چمن', 'علف', 'شیشه', 'قلوه سنگ', 'مس', 'کوارتز', 'بازالت', 'ماگما', 'گلو استون', 'یخ آبی', 'چوب', 'آجر', 'گرانیت', 'دیوریت', 'آندزیت', 'کلسیت', 'تاف', 'آمتیست', 'sang', 'khak', 'geras', 'gelas', 'kabeleston', 'daymond', 'ahan', 'tala', 'zoghal', 'kol', 'shen', 'riig', 'choob', 'derakht', 'barg', 'redston', 'zomorod', 'koartz', 'bazalt', 'glowstone', 'magma', 'endstone', 'soul sand', 'packed ice', 'blue ice', 'ajor'
 ];
 const CUSTOM_VOCABULARY = (process.env.GEMINI_CUSTOM_VOCABULARY || DEFAULT_CUSTOM_VOCABULARY.join('|'))
-  .split('|').map(value => value.trim()).filter(Boolean).slice(0, 100);
+  .split('|').map(value => value.trim()).filter(Boolean).slice(0, 100); // best-practice cap for recognition bias
 const rawVadSilenceMs = Number(process.env.GEMINI_VAD_SILENCE_MS || 280);
 const VAD_SILENCE_MS = Number.isFinite(rawVadSilenceMs)
   ? Math.max(180, Math.min(1200, rawVadSilenceMs))
@@ -225,6 +220,7 @@ class PlayerVoiceSession {
     this.turnMatchedMaterials = new Set();
     this.lastFinalHash = '';
     this.lastFinalAt = 0;
+    this.lastTranscriptSent = '';
     this.turnResetTimer = null;
   }
 
@@ -260,6 +256,11 @@ class PlayerVoiceSession {
     if (!normalized) return;
 
     const now = Date.now();
+    const displayText = String(text).replace(/[\r\n\t]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 280);
+    if (displayText && (displayText !== this.lastTranscriptSent || isFinal)) {
+      safeSend(this.owner.pluginSocket, { type: 'transcript', text: displayText, final: Boolean(isFinal) });
+      this.lastTranscriptSent = isFinal ? '' : displayText;
+    }
     if (isFinal) {
       const hash = crypto.createHash('sha1').update(normalized).digest('hex');
       if (hash === this.lastFinalHash && now - this.lastFinalAt < 1600) return;
