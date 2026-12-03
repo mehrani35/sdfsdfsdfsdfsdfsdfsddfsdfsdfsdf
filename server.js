@@ -10,6 +10,22 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT || 8080);
 const PATH = process.env.WS_PATH || '/voice';
 const MODEL = process.env.GEMINI_MODEL || 'models/gemini-3.5-transcribe-live';
+const LANGUAGE_CODES = (process.env.GEMINI_LANGUAGE_CODES || 'fa-IR,en-US')
+  .split(',').map(value => value.trim()).filter(Boolean);
+const DEFAULT_CUSTOM_VOCABULARY = [
+  'Minecraft', 'stone', 'stone block', 'diamond', 'diamond ore', 'deepslate diamond ore',
+  'diamond block', 'grass block', 'short grass', 'tall grass', 'glass', 'cobblestone',
+  'dirt', 'sand', 'gravel', 'deepslate', 'redstone', 'iron ore', 'gold ore', 'coal ore',
+  'emerald ore', 'lapis lazuli', 'obsidian', 'netherrack', 'bedrock', 'ancient debris',
+  'netherite', 'سنگ', 'استون', 'دایمند', 'دایموند', 'الماس', 'گرس', 'گراس', 'گلس',
+  'کابل استون', 'خاک', 'شن', 'آهن', 'طلا', 'زغال', 'زمرد'
+];
+const CUSTOM_VOCABULARY = (process.env.GEMINI_CUSTOM_VOCABULARY || DEFAULT_CUSTOM_VOCABULARY.join('|'))
+  .split('|').map(value => value.trim()).filter(Boolean).slice(0, 100);
+const rawVadSilenceMs = Number(process.env.GEMINI_VAD_SILENCE_MS || 280);
+const VAD_SILENCE_MS = Number.isFinite(rawVadSilenceMs)
+  ? Math.max(180, Math.min(1200, rawVadSilenceMs))
+  : 280;
 const SHARED_SECRET = process.env.PLUGIN_SHARED_SECRET || '';
 const MAX_CLIENTS = Number(process.env.MAX_VOICE_SESSIONS || 12);
 const LOG_TRANSCRIPTS = String(process.env.LOG_TRANSCRIPTS || 'false').toLowerCase() === 'true';
@@ -79,7 +95,19 @@ class GeminiTranscriber {
         setup: {
           model: MODEL,
           generationConfig: { responseModalities: ['TEXT'] },
-          inputAudioTranscription: { mode: 'VERBATIM', languageCodes: [] }
+          realtimeInputConfig: {
+            automaticActivityDetection: {
+              startOfSpeechSensitivity: 'START_SENSITIVITY_HIGH',
+              endOfSpeechSensitivity: 'END_SENSITIVITY_HIGH',
+              prefixPaddingMs: 80,
+              silenceDurationMs: VAD_SILENCE_MS
+            }
+          },
+          inputAudioTranscription: {
+            mode: 'VERBATIM',
+            languageCodes: LANGUAGE_CODES,
+            customVocabulary: CUSTOM_VOCABULARY
+          }
         }
       }));
     });
@@ -94,6 +122,7 @@ class GeminiTranscriber {
         this.retryCount = 0;
         this.flushPending();
         console.log(`[gemini] transcription session ready for ${this.owner.playerName}`);
+        safeSend(this.owner.pluginSocket, { type: 'status', status: 'gemini_ready' });
         return;
       }
 
@@ -104,9 +133,15 @@ class GeminiTranscriber {
         return;
       }
 
-      const text = message.serverContent?.inputTranscription?.text;
-      if (typeof text === 'string' && text.trim()) {
-        this.owner.onTranscript(text.trim());
+      const serverContent = message.serverContent;
+      const interimText = serverContent?.interimInputTranscription?.text;
+      if (typeof interimText === 'string' && interimText.trim()) {
+        this.owner.onTranscript(interimText.trim(), false);
+      }
+
+      const finalText = serverContent?.inputTranscription?.text;
+      if (typeof finalText === 'string' && finalText.trim()) {
+        this.owner.onTranscript(finalText.trim(), true);
       }
     });
 
@@ -187,8 +222,10 @@ class PlayerVoiceSession {
     this.matcher = null;
     this.transcriber = null;
     this.started = false;
-    this.lastTextHash = '';
-    this.lastTextAt = 0;
+    this.turnMatchedMaterials = new Set();
+    this.lastFinalHash = '';
+    this.lastFinalAt = 0;
+    this.turnResetTimer = null;
   }
 
   start(payload) {
@@ -218,22 +255,42 @@ class PlayerVoiceSession {
     safeSend(this.pluginSocket, { type: 'status', status: 'listening' });
   }
 
-  onTranscript(text) {
+  onTranscript(text, isFinal = false) {
+    const normalized = normalizeText(text);
+    if (!normalized) return;
+
     const now = Date.now();
-    const hash = crypto.createHash('sha1').update(normalizeText(text)).digest('hex');
-    if (hash === this.lastTextHash && now - this.lastTextAt < 2500) return;
-    this.lastTextHash = hash;
-    this.lastTextAt = now;
+    if (isFinal) {
+      const hash = crypto.createHash('sha1').update(normalized).digest('hex');
+      if (hash === this.lastFinalHash && now - this.lastFinalAt < 1600) return;
+      this.lastFinalHash = hash;
+      this.lastFinalAt = now;
+    }
 
     const matches = findMatches(text, this.matcher);
-    if (!matches.length) return;
+    const freshMatches = matches.filter(material => !this.turnMatchedMaterials.has(material));
+    for (const material of freshMatches) this.turnMatchedMaterials.add(material);
 
-    if (LOG_TRANSCRIPTS) {
-      console.log(`[match] ${this.playerName}: "${text.slice(0, 180)}" -> ${matches.join(', ')}`);
-    } else {
-      console.log(`[match] ${this.playerName}: ${matches.join(', ')}`);
+    if (freshMatches.length) {
+      const kind = isFinal ? 'final' : 'interim';
+      if (LOG_TRANSCRIPTS) {
+        console.log(`[match:${kind}] ${this.playerName}: "${text.slice(0, 180)}" -> ${freshMatches.join(', ')}`);
+      } else {
+        console.log(`[match:${kind}] ${this.playerName}: ${freshMatches.join(', ')}`);
+      }
+      safeSend(this.pluginSocket, { type: 'block_hit', materials: freshMatches });
     }
-    safeSend(this.pluginSocket, { type: 'block_hit', materials: matches });
+
+    // Interim hypotheses can change while the player is still speaking.
+    // Keep deduplication through the final result, then allow the next utterance.
+    if (isFinal) {
+      if (this.turnResetTimer) clearTimeout(this.turnResetTimer);
+      this.turnResetTimer = setTimeout(() => {
+        this.turnMatchedMaterials.clear();
+        this.turnResetTimer = null;
+      }, 450);
+      this.turnResetTimer.unref?.();
+    }
   }
 
   pushAudio(buffer) {
@@ -242,6 +299,8 @@ class PlayerVoiceSession {
   }
 
   close() {
+    if (this.turnResetTimer) clearTimeout(this.turnResetTimer);
+    this.turnResetTimer = null;
     if (this.transcriber) this.transcriber.close();
   }
 }
@@ -319,7 +378,7 @@ wss.on('connection', ws => {
 
 httpServer.listen(PORT, '0.0.0.0', () => {
   console.log(`[http] ChunkVoice AI gateway listening on ${PORT}`);
-  console.log(`[config] websocket path=${PATH}, model=${MODEL}, Gemini keys=${KEYS.length}`);
+  console.log(`[config] websocket path=${PATH}, model=${MODEL}, Gemini keys=${KEYS.length}, languages=${LANGUAGE_CODES.join(',')}, VAD silence=${VAD_SILENCE_MS}ms`);
   if (!SHARED_SECRET) console.warn('[security] PLUGIN_SHARED_SECRET is empty. Plugin connections will be rejected.');
   if (!KEYS.length) console.warn('[gemini] No GEMINI_API_KEY_1..4 variables are set.');
 });

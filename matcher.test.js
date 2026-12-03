@@ -36,3 +36,23 @@ test('Persian grass alias maps to grass block and grass plants', () => {
 test('does not match stone inside the word cobblestone', () => {
   assert.deepEqual(findMatches('cobblestone', matcher), ['COBBLESTONE']);
 });
+
+
+test('matches Persian word سنگ as the exact Stone material', () => {
+  assert.deepEqual(findMatches('امروز رفتم غار و سنگ پیدا کردم', matcher), ['STONE']);
+});
+
+test('matches Persian and English aliases in the same sentence', () => {
+  const result = new Set(findMatches('سنگ کندم بعد Diamond پیدا کردم', matcher));
+  for (const id of ['STONE', 'DIAMOND_ORE', 'DEEPSLATE_DIAMOND_ORE', 'DIAMOND_BLOCK']) {
+    assert.ok(result.has(id), `expected ${id}`);
+  }
+});
+
+test('does not match سنگ inside a longer Persian word such as سنگین', () => {
+  assert.deepEqual(findMatches('امروز خیلی سنگین بود', matcher), []);
+});
+
+test('matches spoken Persian pronunciation sang as Stone', () => {
+  assert.deepEqual(findMatches('من sang پیدا کردم', matcher), ['STONE']);
+});

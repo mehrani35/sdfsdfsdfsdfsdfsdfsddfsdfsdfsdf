@@ -1,27 +1,130 @@
 {
-  "دایمند": ["*DIAMOND_FAMILY*"],
-  "دایموند": ["*DIAMOND_FAMILY*"],
-  "الماس": ["*DIAMOND_FAMILY*"],
-  "استون": ["STONE"],
-  "سنگ": ["STONE"],
-  "گرس": ["GRASS_BLOCK", "SHORT_GRASS", "TALL_GRASS"],
-  "چمن": ["GRASS_BLOCK", "SHORT_GRASS", "TALL_GRASS"],
-  "گلس": ["GLASS"],
-  "شیشه": ["GLASS"],
-  "کابل استون": ["COBBLESTONE"],
-  "کابستون": ["COBBLESTONE"],
-  "دایرت": ["DIRT"],
-  "خاک": ["DIRT"],
-  "شن": ["SAND"],
-  "دیپ اسلیت": ["DEEPSLATE"],
-  "رداستون": ["REDSTONE_ORE", "DEEPSLATE_REDSTONE_ORE", "REDSTONE_BLOCK"],
-  "آهن": ["IRON_ORE", "DEEPSLATE_IRON_ORE", "IRON_BLOCK", "RAW_IRON_BLOCK"],
-  "طلا": ["GOLD_ORE", "DEEPSLATE_GOLD_ORE", "GOLD_BLOCK", "RAW_GOLD_BLOCK"],
-  "زغال": ["COAL_ORE", "DEEPSLATE_COAL_ORE", "COAL_BLOCK"],
-  "زمرد": ["EMERALD_ORE", "DEEPSLATE_EMERALD_ORE", "EMERALD_BLOCK"],
-  "ابسیدین": ["OBSIDIAN"],
-  "بدراک": ["BEDROCK"],
-  "لاوا": ["LAVA"],
-  "آب": ["WATER"],
-  "چوب بلوط": ["OAK_LOG", "OAK_PLANKS"]
+  "دایمند": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "دایموند": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "الماس": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "استون": [
+    "STONE"
+  ],
+  "سنگ": [
+    "STONE"
+  ],
+  "گرس": [
+    "GRASS_BLOCK",
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "چمن": [
+    "GRASS_BLOCK",
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "گلس": [
+    "GLASS"
+  ],
+  "شیشه": [
+    "GLASS"
+  ],
+  "کابل استون": [
+    "COBBLESTONE"
+  ],
+  "کابستون": [
+    "COBBLESTONE"
+  ],
+  "دایرت": [
+    "DIRT"
+  ],
+  "خاک": [
+    "DIRT"
+  ],
+  "شن": [
+    "SAND"
+  ],
+  "دیپ اسلیت": [
+    "DEEPSLATE"
+  ],
+  "رداستون": [
+    "REDSTONE_ORE",
+    "DEEPSLATE_REDSTONE_ORE",
+    "REDSTONE_BLOCK"
+  ],
+  "آهن": [
+    "IRON_ORE",
+    "DEEPSLATE_IRON_ORE",
+    "IRON_BLOCK",
+    "RAW_IRON_BLOCK"
+  ],
+  "طلا": [
+    "GOLD_ORE",
+    "DEEPSLATE_GOLD_ORE",
+    "GOLD_BLOCK",
+    "RAW_GOLD_BLOCK"
+  ],
+  "زغال": [
+    "COAL_ORE",
+    "DEEPSLATE_COAL_ORE",
+    "COAL_BLOCK"
+  ],
+  "زمرد": [
+    "EMERALD_ORE",
+    "DEEPSLATE_EMERALD_ORE",
+    "EMERALD_BLOCK"
+  ],
+  "ابسیدین": [
+    "OBSIDIAN"
+  ],
+  "بدراک": [
+    "BEDROCK"
+  ],
+  "لاوا": [
+    "LAVA"
+  ],
+  "آب": [
+    "WATER"
+  ],
+  "چوب بلوط": [
+    "OAK_LOG",
+    "OAK_PLANKS"
+  ],
+  "سنگ معمولی": [
+    "STONE"
+  ],
+  "بلوک سنگ": [
+    "STONE"
+  ],
+  "استون بلاک": [
+    "STONE"
+  ],
+  "sang": [
+    "STONE"
+  ],
+  "sang block": [
+    "STONE"
+  ],
+  "stone block": [
+    "STONE"
+  ],
+  "گراس": [
+    "GRASS_BLOCK",
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "علف": [
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "گلاس": [
+    "GLASS"
+  ],
+  "قلوه سنگ": [
+    "COBBLESTONE"
+  ],
+  "درت": [
+    "DIRT"
+  ]
 }

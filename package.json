@@ -1,6 +1,6 @@
 {
   "name": "chunkvoice-ai-gateway",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "Railway-hosted voice transcription and Minecraft block-name matching gateway for ChunkVoice AI",
