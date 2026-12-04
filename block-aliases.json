@@ -1,104 +1,281 @@
 {
-  "دایمند": [
-    "*DIAMOND_FAMILY*"
-  ],
-  "دایموند": [
-    "*DIAMOND_FAMILY*"
-  ],
-  "الماس": [
-    "*DIAMOND_FAMILY*"
-  ],
-  "استون": [
-    "STONE"
-  ],
-  "سنگ": [
-    "STONE"
-  ],
-  "گرس": [
-    "GRASS_BLOCK",
-    "SHORT_GRASS",
-    "TALL_GRASS"
-  ],
-  "چمن": [
-    "GRASS_BLOCK",
-    "SHORT_GRASS",
-    "TALL_GRASS"
-  ],
-  "گلس": [
-    "GLASS"
-  ],
-  "شیشه": [
-    "GLASS"
-  ],
-  "کابل استون": [
-    "COBBLESTONE"
-  ],
-  "کابستون": [
-    "COBBLESTONE"
-  ],
-  "دایرت": [
-    "DIRT"
-  ],
-  "خاک": [
-    "DIRT"
-  ],
-  "شن": [
-    "SAND"
-  ],
-  "دیپ اسلیت": [
-    "DEEPSLATE"
-  ],
-  "رداستون": [
-    "REDSTONE_ORE",
-    "DEEPSLATE_REDSTONE_ORE",
-    "REDSTONE_BLOCK"
-  ],
-  "آهن": [
-    "IRON_ORE",
+  "ahan": [
     "DEEPSLATE_IRON_ORE",
     "IRON_BLOCK",
+    "IRON_ORE",
     "RAW_IRON_BLOCK"
   ],
-  "طلا": [
-    "GOLD_ORE",
-    "DEEPSLATE_GOLD_ORE",
-    "GOLD_BLOCK",
-    "RAW_GOLD_BLOCK"
+  "ahen": [
+    "DEEPSLATE_IRON_ORE",
+    "IRON_BLOCK",
+    "IRON_ORE",
+    "RAW_IRON_BLOCK"
   ],
-  "زغال": [
-    "COAL_ORE",
-    "DEEPSLATE_COAL_ORE",
-    "COAL_BLOCK"
+  "ajor": [
+    "BRICKS"
   ],
-  "زمرد": [
-    "EMERALD_ORE",
-    "DEEPSLATE_EMERALD_ORE",
-    "EMERALD_BLOCK"
+  "alaf": [
+    "SHORT_GRASS",
+    "TALL_GRASS"
   ],
-  "ابسیدین": [
-    "OBSIDIAN"
+  "amethyst": [
+    "AMETHYST_BLOCK"
   ],
-  "بدراک": [
-    "BEDROCK"
+  "ametist": [
+    "AMETHYST_BLOCK"
   ],
-  "لاوا": [
-    "LAVA"
+  "andesite": [
+    "ANDESITE"
   ],
-  "آب": [
-    "WATER"
+  "andezit": [
+    "ANDESITE"
   ],
-  "چوب بلوط": [
+  "astoon": [
+    "STONE"
+  ],
+  "ayron": [
+    "DEEPSLATE_IRON_ORE",
+    "IRON_BLOCK",
+    "IRON_ORE",
+    "RAW_IRON_BLOCK"
+  ],
+  "barf": [
+    "SNOW_BLOCK"
+  ],
+  "barg": [
+    "OAK_LEAVES"
+  ],
+  "basalt": [
+    "BASALT",
+    "POLISHED_BASALT"
+  ],
+  "bazalt": [
+    "BASALT",
+    "POLISHED_BASALT"
+  ],
+  "blue ice": [
+    "BLUE_ICE"
+  ],
+  "calcite": [
+    "CALCITE"
+  ],
+  "chaman": [
+    "GRASS_BLOCK",
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "choob": [
     "OAK_LOG",
     "OAK_PLANKS"
   ],
-  "سنگ معمولی": [
+  "cobelstone": [
+    "COBBLESTONE"
+  ],
+  "copper": [
+    "COPPER_BLOCK",
+    "COPPER_ORE",
+    "DEEPSLATE_COPPER_ORE",
+    "RAW_COPPER_BLOCK"
+  ],
+  "cracked stone bricks": [
+    "CRACKED_STONE_BRICKS"
+  ],
+  "daimand": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "daimond": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "daymand": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "daymond": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "deep slate": [
+    "DEEPSLATE"
+  ],
+  "derakht": [
+    "OAK_LOG"
+  ],
+  "deymond": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "diorite": [
+    "DIORITE"
+  ],
+  "dip slate": [
+    "DEEPSLATE"
+  ],
+  "diyorit": [
+    "DIORITE"
+  ],
+  "drip stone": [
+    "DRIPSTONE_BLOCK"
+  ],
+  "dripstone": [
+    "DRIPSTONE_BLOCK"
+  ],
+  "end stone": [
+    "END_STONE"
+  ],
+  "endstone": [
+    "END_STONE"
+  ],
+  "estoon": [
     "STONE"
   ],
-  "بلوک سنگ": [
-    "STONE"
+  "gel": [
+    "CLAY"
   ],
-  "استون بلاک": [
-    "STONE"
+  "gelaas": [
+    "GLASS"
+  ],
+  "gelas": [
+    "GLASS"
+  ],
+  "geranit": [
+    "GRANITE"
+  ],
+  "geras": [
+    "GRASS_BLOCK",
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "glow ston": [
+    "GLOWSTONE"
+  ],
+  "glowstone": [
+    "GLOWSTONE"
+  ],
+  "granite": [
+    "GRANITE"
+  ],
+  "gras": [
+    "GRASS_BLOCK",
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "kabeleston": [
+    "COBBLESTONE"
+  ],
+  "kabliston": [
+    "COBBLESTONE"
+  ],
+  "kalcit": [
+    "CALCITE"
+  ],
+  "khaak": [
+    "DIRT"
+  ],
+  "khak": [
+    "DIRT"
+  ],
+  "khak ro": [
+    "DIRT"
+  ],
+  "khaka": [
+    "DIRT"
+  ],
+  "khakaro": [
+    "DIRT"
+  ],
+  "khake": [
+    "DIRT"
+  ],
+  "khakha": [
+    "DIRT"
+  ],
+  "khako": [
+    "DIRT"
+  ],
+  "koartz": [
+    "NETHER_QUARTZ_ORE",
+    "QUARTZ_BLOCK"
+  ],
+  "kobblestone": [
+    "COBBLESTONE"
+  ],
+  "kobleston": [
+    "COBBLESTONE"
+  ],
+  "kol": [
+    "COAL_BLOCK",
+    "COAL_ORE",
+    "DEEPSLATE_COAL_ORE"
+  ],
+  "kool": [
+    "COAL_BLOCK",
+    "COAL_ORE",
+    "DEEPSLATE_COAL_ORE"
+  ],
+  "koper": [
+    "COPPER_BLOCK",
+    "COPPER_ORE",
+    "DEEPSLATE_COPPER_ORE",
+    "RAW_COPPER_BLOCK"
+  ],
+  "leaf": [
+    "OAK_LEAVES"
+  ],
+  "leaves": [
+    "OAK_LEAVES"
+  ],
+  "log": [
+    "OAK_LOG"
+  ],
+  "logs": [
+    "OAK_LOG"
+  ],
+  "magma": [
+    "MAGMA_BLOCK"
+  ],
+  "mes": [
+    "COPPER_BLOCK",
+    "COPPER_ORE",
+    "DEEPSLATE_COPPER_ORE",
+    "RAW_COPPER_BLOCK"
+  ],
+  "mossy stone bricks": [
+    "MOSSY_STONE_BRICKS"
+  ],
+  "nether bricks": [
+    "NETHER_BRICKS"
+  ],
+  "packed ice": [
+    "PACKED_ICE"
+  ],
+  "plank": [
+    "OAK_PLANKS"
+  ],
+  "planks": [
+    "OAK_PLANKS"
+  ],
+  "quartz": [
+    "NETHER_QUARTZ_ORE",
+    "QUARTZ_BLOCK"
+  ],
+  "red nether bricks": [
+    "RED_NETHER_BRICKS"
+  ],
+  "red ston": [
+    "DEEPSLATE_REDSTONE_ORE",
+    "REDSTONE_BLOCK",
+    "REDSTONE_ORE"
+  ],
+  "redston": [
+    "DEEPSLATE_REDSTONE_ORE",
+    "REDSTONE_BLOCK",
+    "REDSTONE_ORE"
+  ],
+  "rig": [
+    "GRAVEL"
+  ],
+  "riig": [
+    "GRAVEL"
+  ],
+  "sand": [
+    "SAND"
   ],
   "sang": [
     "STONE"
@@ -106,52 +283,7 @@
   "sang block": [
     "STONE"
   ],
-  "stone block": [
-    "STONE"
-  ],
-  "گراس": [
-    "GRASS_BLOCK",
-    "SHORT_GRASS",
-    "TALL_GRASS"
-  ],
-  "علف": [
-    "SHORT_GRASS",
-    "TALL_GRASS"
-  ],
-  "گلاس": [
-    "GLASS"
-  ],
-  "قلوه سنگ": [
-    "COBBLESTONE"
-  ],
-  "درت": [
-    "DIRT"
-  ],
-  "سنگو": [
-    "STONE"
-  ],
-  "سنگه": [
-    "STONE"
-  ],
-  "سنگا": [
-    "STONE"
-  ],
-  "سنگها": [
-    "STONE"
-  ],
-  "سنگ ها": [
-    "STONE"
-  ],
-  "سنگارو": [
-    "STONE"
-  ],
-  "سنگ رو": [
-    "STONE"
-  ],
-  "سنگرا": [
-    "STONE"
-  ],
-  "sange": [
+  "sang ro": [
     "STONE"
   ],
   "sangam": [
@@ -160,84 +292,14 @@
   "sangaro": [
     "STONE"
   ],
-  "sang ro": [
+  "sange": [
     "STONE"
   ],
   "sangha": [
     "STONE"
   ],
-  "ston": [
-    "STONE"
-  ],
-  "stoon": [
-    "STONE"
-  ],
-  "astoon": [
-    "STONE"
-  ],
-  "خاکو": [
-    "DIRT"
-  ],
-  "خاکه": [
-    "DIRT"
-  ],
-  "خاکا": [
-    "DIRT"
-  ],
-  "خاکها": [
-    "DIRT"
-  ],
-  "خاک ها": [
-    "DIRT"
-  ],
-  "خاکارو": [
-    "DIRT"
-  ],
-  "خاک رو": [
-    "DIRT"
-  ],
-  "khak": [
-    "DIRT"
-  ],
-  "khaak": [
-    "DIRT"
-  ],
-  "khake": [
-    "DIRT"
-  ],
-  "khako": [
-    "DIRT"
-  ],
-  "khakaro": [
-    "DIRT"
-  ],
-  "khak ro": [
-    "DIRT"
-  ],
-  "geras": [
-    "GRASS_BLOCK",
-    "SHORT_GRASS",
-    "TALL_GRASS"
-  ],
-  "gras": [
-    "GRASS_BLOCK",
-    "SHORT_GRASS",
-    "TALL_GRASS"
-  ],
-  "chaman": [
-    "GRASS_BLOCK",
-    "SHORT_GRASS",
-    "TALL_GRASS"
-  ],
-  "alaf": [
-    "SHORT_GRASS",
-    "TALL_GRASS"
-  ],
-  "gelas": [
-    "GLASS"
-  ],
-  "gelaas": [
-    "GLASS"
+  "shen": [
+    "SAND"
   ],
   "shishe": [
     "GLASS"
@@ -245,413 +307,3441 @@
   "shisheh": [
     "GLASS"
   ],
-  "کابلی استون": [
-    "COBBLESTONE"
-  ],
-  "kabeleston": [
-    "COBBLESTONE"
-  ],
-  "kabliston": [
-    "COBBLESTONE"
-  ],
-  "kobleston": [
-    "COBBLESTONE"
-  ],
-  "cobelstone": [
-    "COBBLESTONE"
-  ],
-  "kobblestone": [
-    "COBBLESTONE"
-  ],
-  "daymond": [
-    "*DIAMOND_FAMILY*"
-  ],
-  "daimond": [
-    "*DIAMOND_FAMILY*"
-  ],
-  "daimand": [
-    "*DIAMOND_FAMILY*"
-  ],
-  "deymond": [
-    "*DIAMOND_FAMILY*"
-  ],
-  "daymand": [
-    "*DIAMOND_FAMILY*"
-  ],
-  "اهن": [
-    "IRON_ORE",
-    "DEEPSLATE_IRON_ORE",
-    "IRON_BLOCK",
-    "RAW_IRON_BLOCK"
-  ],
-  "ahan": [
-    "IRON_ORE",
-    "DEEPSLATE_IRON_ORE",
-    "IRON_BLOCK",
-    "RAW_IRON_BLOCK"
-  ],
-  "ahen": [
-    "IRON_ORE",
-    "DEEPSLATE_IRON_ORE",
-    "IRON_BLOCK",
-    "RAW_IRON_BLOCK"
-  ],
-  "ayron": [
-    "IRON_ORE",
-    "DEEPSLATE_IRON_ORE",
-    "IRON_BLOCK",
-    "RAW_IRON_BLOCK"
-  ],
-  "tala": [
-    "GOLD_ORE",
-    "DEEPSLATE_GOLD_ORE",
-    "GOLD_BLOCK",
-    "RAW_GOLD_BLOCK"
-  ],
-  "zoghal": [
-    "COAL_ORE",
-    "DEEPSLATE_COAL_ORE",
-    "COAL_BLOCK"
-  ],
-  "kol": [
-    "COAL_ORE",
-    "DEEPSLATE_COAL_ORE",
-    "COAL_BLOCK"
-  ],
-  "kool": [
-    "COAL_ORE",
-    "DEEPSLATE_COAL_ORE",
-    "COAL_BLOCK"
-  ],
-  "shen": [
-    "SAND"
-  ],
-  "sand": [
-    "SAND"
-  ],
-  "ریگ": [
-    "GRAVEL"
-  ],
-  "rig": [
-    "GRAVEL"
-  ],
-  "riig": [
-    "GRAVEL"
-  ],
-  "zomorod": [
-    "EMERALD_ORE",
-    "DEEPSLATE_EMERALD_ORE",
-    "EMERALD_BLOCK"
-  ],
-  "redston": [
-    "REDSTONE_ORE",
-    "DEEPSLATE_REDSTONE_ORE",
-    "REDSTONE_BLOCK"
-  ],
-  "red ston": [
-    "REDSTONE_ORE",
-    "DEEPSLATE_REDSTONE_ORE",
-    "REDSTONE_BLOCK"
-  ],
-  "dip slate": [
-    "DEEPSLATE"
-  ],
-  "deep slate": [
-    "DEEPSLATE"
-  ],
-  "آجر": [
-    "BRICKS"
-  ],
-  "ajor": [
-    "BRICKS"
-  ],
-  "خاک رس": [
-    "CLAY"
-  ],
-  "gel": [
-    "CLAY"
-  ],
-  "گل رس": [
-    "CLAY"
-  ],
-  "چوب": [
-    "OAK_LOG",
-    "OAK_PLANKS"
-  ],
-  "choob": [
-    "OAK_LOG",
-    "OAK_PLANKS"
-  ],
-  "درخت": [
-    "OAK_LOG"
-  ],
-  "derakht": [
-    "OAK_LOG"
-  ],
-  "برگ": [
-    "OAK_LEAVES"
-  ],
-  "barg": [
-    "OAK_LEAVES"
-  ],
-  "estoon": [
-    "STONE"
-  ],
-  "khakha": [
-    "DIRT"
-  ],
-  "khaka": [
-    "DIRT"
-  ],
-  "ذغال": [
-    "COAL_ORE",
-    "DEEPSLATE_COAL_ORE",
-    "COAL_BLOCK"
-  ],
-  "ماسه": [
-    "SAND"
-  ],
-  "سنگ عمیق": [
-    "DEEPSLATE"
-  ],
-  "یخ": [
-    "ICE"
-  ],
-  "yakh": [
-    "ICE"
-  ],
-  "برف": [
-    "SNOW_BLOCK"
-  ],
-  "barf": [
-    "SNOW_BLOCK"
-  ],
-  "مس": [
-    "COPPER_ORE",
-    "DEEPSLATE_COPPER_ORE",
-    "COPPER_BLOCK",
-    "RAW_COPPER_BLOCK"
-  ],
-  "mes": [
-    "COPPER_ORE",
-    "DEEPSLATE_COPPER_ORE",
-    "COPPER_BLOCK",
-    "RAW_COPPER_BLOCK"
-  ],
-  "copper": [
-    "COPPER_ORE",
-    "DEEPSLATE_COPPER_ORE",
-    "COPPER_BLOCK",
-    "RAW_COPPER_BLOCK"
-  ],
-  "koper": [
-    "COPPER_ORE",
-    "DEEPSLATE_COPPER_ORE",
-    "COPPER_BLOCK",
-    "RAW_COPPER_BLOCK"
-  ],
-  "کوارتز": [
-    "NETHER_QUARTZ_ORE",
-    "QUARTZ_BLOCK"
-  ],
-  "koartz": [
-    "NETHER_QUARTZ_ORE",
-    "QUARTZ_BLOCK"
-  ],
-  "quartz": [
-    "NETHER_QUARTZ_ORE",
-    "QUARTZ_BLOCK"
-  ],
-  "بازالت": [
-    "BASALT",
-    "POLISHED_BASALT"
-  ],
-  "bazalt": [
-    "BASALT",
-    "POLISHED_BASALT"
-  ],
-  "basalt": [
-    "BASALT",
-    "POLISHED_BASALT"
-  ],
-  "گلو استون": [
-    "GLOWSTONE"
-  ],
-  "glowstone": [
-    "GLOWSTONE"
-  ],
-  "glow ston": [
-    "GLOWSTONE"
-  ],
-  "ماگما": [
-    "MAGMA_BLOCK"
-  ],
-  "magma": [
-    "MAGMA_BLOCK"
-  ],
-  "مگما": [
-    "MAGMA_BLOCK"
-  ],
-  "سنگ پایان": [
-    "END_STONE"
-  ],
-  "اند استون": [
-    "END_STONE"
-  ],
-  "end stone": [
-    "END_STONE"
-  ],
-  "endstone": [
-    "END_STONE"
-  ],
-  "سول سند": [
-    "SOUL_SAND"
-  ],
   "soul sand": [
     "SOUL_SAND"
-  ],
-  "سول سويل": [
-    "SOUL_SOIL"
   ],
   "soul soil": [
     "SOUL_SOIL"
   ],
-  "یخ فشرده": [
-    "PACKED_ICE"
+  "ston": [
+    "STONE"
   ],
-  "packed ice": [
-    "PACKED_ICE"
+  "stone block": [
+    "STONE"
   ],
-  "یخ آبی": [
-    "BLUE_ICE"
+  "stone bricks": [
+    "STONE_BRICKS"
   ],
-  "blue ice": [
-    "BLUE_ICE"
+  "stoon": [
+    "STONE"
   ],
-  "گرانیت": [
-    "GRANITE"
+  "tala": [
+    "DEEPSLATE_GOLD_ORE",
+    "GOLD_BLOCK",
+    "GOLD_ORE",
+    "RAW_GOLD_BLOCK"
   ],
-  "granite": [
-    "GRANITE"
-  ],
-  "geranit": [
-    "GRANITE"
-  ],
-  "دیوریت": [
-    "DIORITE"
-  ],
-  "diorite": [
-    "DIORITE"
-  ],
-  "diyorit": [
-    "DIORITE"
-  ],
-  "آندزیت": [
-    "ANDESITE"
-  ],
-  "andesite": [
-    "ANDESITE"
-  ],
-  "andezit": [
-    "ANDESITE"
-  ],
-  "کلسیت": [
-    "CALCITE"
-  ],
-  "calcite": [
-    "CALCITE"
-  ],
-  "kalcit": [
-    "CALCITE"
-  ],
-  "تاف": [
+  "toof": [
     "TUFF"
   ],
   "tuff": [
     "TUFF"
   ],
-  "toof": [
-    "TUFF"
+  "yakh": [
+    "ICE"
   ],
-  "دریپ استون": [
-    "DRIPSTONE_BLOCK"
+  "zoghal": [
+    "COAL_BLOCK",
+    "COAL_ORE",
+    "DEEPSLATE_COAL_ORE"
   ],
-  "dripstone": [
-    "DRIPSTONE_BLOCK"
+  "zomorod": [
+    "DEEPSLATE_EMERALD_ORE",
+    "EMERALD_BLOCK",
+    "EMERALD_ORE"
   ],
-  "drip stone": [
-    "DRIPSTONE_BLOCK"
+  "آب": [
+    "WATER"
   ],
-  "آمتیست": [
-    "AMETHYST_BLOCK"
+  "آبزرور": [
+    "OBSERVER"
   ],
-  "amethyst": [
-    "AMETHYST_BLOCK"
-  ],
-  "ametist": [
-    "AMETHYST_BLOCK"
-  ],
-  "استون بریک": [
-    "STONE_BRICKS"
-  ],
-  "stone bricks": [
-    "STONE_BRICKS"
-  ],
-  "سنگ آجری": [
-    "STONE_BRICKS"
-  ],
-  "ماس استون بریک": [
-    "MOSSY_STONE_BRICKS"
-  ],
-  "mossy stone bricks": [
-    "MOSSY_STONE_BRICKS"
-  ],
-  "کراکند استون بریک": [
-    "CRACKED_STONE_BRICKS"
-  ],
-  "cracked stone bricks": [
-    "CRACKED_STONE_BRICKS"
-  ],
-  "نتر بریک": [
-    "NETHER_BRICKS"
-  ],
-  "nether bricks": [
-    "NETHER_BRICKS"
+  "آجر": [
+    "BRICKS"
   ],
   "آجر ندر": [
     "NETHER_BRICKS"
   ],
-  "رد نتر بریک": [
-    "RED_NETHER_BRICKS"
+  "آرنج استیند گلس": [
+    "ORANGE_STAINED_GLASS"
   ],
-  "red nether bricks": [
-    "RED_NETHER_BRICKS"
+  "آرنج استیند گلس پین": [
+    "ORANGE_STAINED_GLASS_PANE"
+  ],
+  "آرنج بد": [
+    "ORANGE_BED"
+  ],
+  "آرنج بنر": [
+    "ORANGE_BANNER"
+  ],
+  "آرنج تراکتوا": [
+    "ORANGE_TERRACOTTA"
+  ],
+  "آرنج تولیپ": [
+    "ORANGE_TULIP"
+  ],
+  "آرنج شالکر باکس": [
+    "ORANGE_SHULKER_BOX"
+  ],
+  "آرنج وال بنر": [
+    "ORANGE_WALL_BANNER"
+  ],
+  "آرنج وول": [
+    "ORANGE_WOOL"
+  ],
+  "آرنج کارپت": [
+    "ORANGE_CARPET"
+  ],
+  "آرنج کانکریت": [
+    "ORANGE_CONCRETE"
+  ],
+  "آرنج کانکریت پاودر": [
+    "ORANGE_CONCRETE_POWDER"
+  ],
+  "آرنج کندل": [
+    "ORANGE_CANDLE"
+  ],
+  "آرنج کندل کیک": [
+    "ORANGE_CANDLE_CAKE"
+  ],
+  "آرنج گلیزد تراکتوا": [
+    "ORANGE_GLAZED_TERRACOTTA"
+  ],
+  "آزالیا": [
+    "AZALEA"
+  ],
+  "آزالیا لیوز": [
+    "AZALEA_LEAVES"
+  ],
+  "آلیوم": [
+    "ALLIUM"
+  ],
+  "آمتیست": [
+    "AMETHYST_BLOCK"
+  ],
+  "آمتیست بلاک": [
+    "AMETHYST_BLOCK"
+  ],
+  "آمتیست کلاستر": [
+    "AMETHYST_CLUSTER"
+  ],
+  "آندزیت": [
+    "ANDESITE"
+  ],
+  "آهن": [
+    "DEEPSLATE_IRON_ORE",
+    "IRON_BLOCK",
+    "IRON_ORE",
+    "RAW_IRON_BLOCK"
+  ],
+  "آکاسیا استرز": [
+    "ACACIA_STAIRS"
+  ],
+  "آکاسیا اسلب": [
+    "ACACIA_SLAB"
+  ],
+  "آکاسیا باتن": [
+    "ACACIA_BUTTON"
+  ],
+  "آکاسیا ترپ دور": [
+    "ACACIA_TRAPDOOR"
+  ],
+  "آکاسیا دور": [
+    "ACACIA_DOOR"
+  ],
+  "آکاسیا ساین": [
+    "ACACIA_SIGN"
+  ],
+  "آکاسیا سپلینگ": [
+    "ACACIA_SAPLING"
+  ],
+  "آکاسیا فنس": [
+    "ACACIA_FENCE"
+  ],
+  "آکاسیا فنس گیت": [
+    "ACACIA_FENCE_GATE"
+  ],
+  "آکاسیا لاگ": [
+    "ACACIA_LOG"
+  ],
+  "آکاسیا لیوز": [
+    "ACACIA_LEAVES"
+  ],
+  "آکاسیا هنگینگ ساین": [
+    "ACACIA_HANGING_SIGN"
+  ],
+  "آکاسیا وال ساین": [
+    "ACACIA_WALL_SIGN"
+  ],
+  "آکاسیا وال هنگینگ ساین": [
+    "ACACIA_WALL_HANGING_SIGN"
+  ],
+  "آکاسیا وود": [
+    "ACACIA_WOOD"
+  ],
+  "آکاسیا پرشر پلیت": [
+    "ACACIA_PRESSURE_PLATE"
+  ],
+  "آکاسیا پلنکس": [
+    "ACACIA_PLANKS"
+  ],
+  "آکس آی دیزی": [
+    "OXEYE_DAISY"
+  ],
+  "آکسیدایزد چیزلد کاپر": [
+    "OXIDIZED_CHISELED_COPPER"
+  ],
+  "آکسیدایزد کات کاپر": [
+    "OXIDIZED_CUT_COPPER"
+  ],
+  "آکسیدایزد کات کاپر استرز": [
+    "OXIDIZED_CUT_COPPER_STAIRS"
+  ],
+  "آکسیدایزد کات کاپر اسلب": [
+    "OXIDIZED_CUT_COPPER_SLAB"
+  ],
+  "آکسیدایزد کاپر": [
+    "OXIDIZED_COPPER"
+  ],
+  "آکسیدایزد کاپر بالب": [
+    "OXIDIZED_COPPER_BULB"
+  ],
+  "آکسیدایزد کاپر ترپ دور": [
+    "OXIDIZED_COPPER_TRAPDOOR"
+  ],
+  "آکسیدایزد کاپر دور": [
+    "OXIDIZED_COPPER_DOOR"
+  ],
+  "آکسیدایزد کاپر گریت": [
+    "OXIDIZED_COPPER_GRATE"
+  ],
+  "آیرن اور": [
+    "IRON_ORE"
+  ],
+  "آیرن بارز": [
+    "IRON_BARS"
+  ],
+  "آیرن بلاک": [
+    "IRON_BLOCK"
+  ],
+  "آیرن ترپ دور": [
+    "IRON_TRAPDOOR"
+  ],
+  "آیرن دور": [
+    "IRON_DOOR"
+  ],
+  "آیس": [
+    "ICE"
+  ],
+  "ابسیدین": [
+    "OBSIDIAN"
+  ],
+  "اتچد ملن استم": [
+    "ATTACHED_MELON_STEM"
+  ],
+  "اتچد پامپکین استم": [
+    "ATTACHED_PUMPKIN_STEM"
+  ],
+  "استراکچر بلاک": [
+    "STRUCTURE_BLOCK"
+  ],
+  "استراکچر وید": [
+    "STRUCTURE_VOID"
+  ],
+  "استریپت آکاسیا لاگ": [
+    "STRIPPED_ACACIA_LOG"
+  ],
+  "استریپت آکاسیا وود": [
+    "STRIPPED_ACACIA_WOOD"
+  ],
+  "استریپت اسپروس لاگ": [
+    "STRIPPED_SPRUCE_LOG"
+  ],
+  "استریپت اسپروس وود": [
+    "STRIPPED_SPRUCE_WOOD"
+  ],
+  "استریپت اوک لاگ": [
+    "STRIPPED_OAK_LOG"
+  ],
+  "استریپت اوک وود": [
+    "STRIPPED_OAK_WOOD"
+  ],
+  "استریپت بامبو بلاک": [
+    "STRIPPED_BAMBOO_BLOCK"
+  ],
+  "استریپت برچ لاگ": [
+    "STRIPPED_BIRCH_LOG"
+  ],
+  "استریپت برچ وود": [
+    "STRIPPED_BIRCH_WOOD"
+  ],
+  "استریپت جانگل لاگ": [
+    "STRIPPED_JUNGLE_LOG"
+  ],
+  "استریپت جانگل وود": [
+    "STRIPPED_JUNGLE_WOOD"
+  ],
+  "استریپت دارک اوک لاگ": [
+    "STRIPPED_DARK_OAK_LOG"
+  ],
+  "استریپت دارک اوک وود": [
+    "STRIPPED_DARK_OAK_WOOD"
+  ],
+  "استریپت منگروو لاگ": [
+    "STRIPPED_MANGROVE_LOG"
+  ],
+  "استریپت منگروو وود": [
+    "STRIPPED_MANGROVE_WOOD"
+  ],
+  "استریپت وارپت استم": [
+    "STRIPPED_WARPED_STEM"
+  ],
+  "استریپت وارپت هایفی": [
+    "STRIPPED_WARPED_HYPHAE"
+  ],
+  "استریپت چری لاگ": [
+    "STRIPPED_CHERRY_LOG"
+  ],
+  "استریپت چری وود": [
+    "STRIPPED_CHERRY_WOOD"
+  ],
+  "استریپت کریمسن استم": [
+    "STRIPPED_CRIMSON_STEM"
+  ],
+  "استریپت کریمسن هایفی": [
+    "STRIPPED_CRIMSON_HYPHAE"
+  ],
+  "استون": [
+    "STONE"
+  ],
+  "استون استرز": [
+    "STONE_STAIRS"
+  ],
+  "استون اسلب": [
+    "STONE_SLAB"
+  ],
+  "استون باتن": [
+    "STONE_BUTTON"
+  ],
+  "استون بریک": [
+    "STONE_BRICKS"
+  ],
+  "استون بریک استرز": [
+    "STONE_BRICK_STAIRS"
+  ],
+  "استون بریک اسلب": [
+    "STONE_BRICK_SLAB"
+  ],
+  "استون بریک وال": [
+    "STONE_BRICK_WALL"
+  ],
+  "استون بریکس": [
+    "STONE_BRICKS"
+  ],
+  "استون بلاک": [
+    "STONE"
+  ],
+  "استون پرشر پلیت": [
+    "STONE_PRESSURE_PLATE"
+  ],
+  "استون کاتر": [
+    "STONECUTTER"
+  ],
+  "استیکی پیستن": [
+    "STICKY_PISTON"
+  ],
+  "اسلایم بلاک": [
+    "SLIME_BLOCK"
+  ],
+  "اسمال آمتیست باد": [
+    "SMALL_AMETHYST_BUD"
+  ],
+  "اسمال دریپ لیف": [
+    "SMALL_DRIPLEAF"
+  ],
+  "اسموث استون": [
+    "SMOOTH_STONE"
+  ],
+  "اسموث استون اسلب": [
+    "SMOOTH_STONE_SLAB"
+  ],
+  "اسموث بازالت": [
+    "SMOOTH_BASALT"
+  ],
+  "اسموث رد سندستون": [
+    "SMOOTH_RED_SANDSTONE"
+  ],
+  "اسموث رد سندستون استرز": [
+    "SMOOTH_RED_SANDSTONE_STAIRS"
+  ],
+  "اسموث سندستون": [
+    "SMOOTH_SANDSTONE"
+  ],
+  "اسموث سندستون استرز": [
+    "SMOOTH_SANDSTONE_STAIRS"
+  ],
+  "اسموث کوارتز": [
+    "SMOOTH_QUARTZ"
+  ],
+  "اسموث کوارتز استرز": [
+    "SMOOTH_QUARTZ_STAIRS"
+  ],
+  "اسموکر": [
+    "SMOKER"
+  ],
+  "اسمیتینگ تیبل": [
+    "SMITHING_TABLE"
+  ],
+  "اسنو": [
+    "SNOW"
+  ],
+  "اسنو بلاک": [
+    "SNOW_BLOCK"
+  ],
+  "اسنیفر اگ": [
+    "SNIFFER_EGG"
+  ],
+  "اسپانج": [
+    "SPONGE"
+  ],
+  "اسپانر": [
+    "SPAWNER"
+  ],
+  "اسپر بلاسم": [
+    "SPORE_BLOSSOM"
+  ],
+  "اسپروس استرز": [
+    "SPRUCE_STAIRS"
+  ],
+  "اسپروس اسلب": [
+    "SPRUCE_SLAB"
+  ],
+  "اسپروس باتن": [
+    "SPRUCE_BUTTON"
+  ],
+  "اسپروس ترپ دور": [
+    "SPRUCE_TRAPDOOR"
+  ],
+  "اسپروس دور": [
+    "SPRUCE_DOOR"
+  ],
+  "اسپروس ساین": [
+    "SPRUCE_SIGN"
+  ],
+  "اسپروس سپلینگ": [
+    "SPRUCE_SAPLING"
+  ],
+  "اسپروس فنس": [
+    "SPRUCE_FENCE"
+  ],
+  "اسپروس فنس گیت": [
+    "SPRUCE_FENCE_GATE"
+  ],
+  "اسپروس لاگ": [
+    "SPRUCE_LOG"
+  ],
+  "اسپروس لیوز": [
+    "SPRUCE_LEAVES"
+  ],
+  "اسپروس هنگینگ ساین": [
+    "SPRUCE_HANGING_SIGN"
+  ],
+  "اسپروس وال ساین": [
+    "SPRUCE_WALL_SIGN"
+  ],
+  "اسپروس وال هنگینگ ساین": [
+    "SPRUCE_WALL_HANGING_SIGN"
+  ],
+  "اسپروس وود": [
+    "SPRUCE_WOOD"
+  ],
+  "اسپروس پرشر پلیت": [
+    "SPRUCE_PRESSURE_PLATE"
+  ],
+  "اسپروس پلنکس": [
+    "SPRUCE_PLANKS"
+  ],
+  "اسکالک": [
+    "SCULK"
+  ],
+  "اسکالک سنسر": [
+    "SCULK_SENSOR"
+  ],
+  "اسکالک شرایکر": [
+    "SCULK_SHRIEKER"
+  ],
+  "اسکالک وین": [
+    "SCULK_VEIN"
+  ],
+  "اسکالک کتلیست": [
+    "SCULK_CATALYST"
+  ],
+  "اسکفولدینگ": [
+    "SCAFFOLDING"
+  ],
+  "اسکلتن اسکال": [
+    "SKELETON_SKULL"
+  ],
+  "اسکلتن وال اسکال": [
+    "SKELETON_WALL_SKULL"
+  ],
+  "الماس": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "امرالد اور": [
+    "EMERALD_ORE"
+  ],
+  "امرالد بلاک": [
+    "EMERALD_BLOCK"
+  ],
+  "اند استون": [
+    "END_STONE"
+  ],
+  "اند استون بریک استرز": [
+    "END_STONE_BRICK_STAIRS"
+  ],
+  "اند استون بریک اسلب": [
+    "END_STONE_BRICK_SLAB"
+  ],
+  "اند استون بریک وال": [
+    "END_STONE_BRICK_WALL"
+  ],
+  "اند استون بریکس": [
+    "END_STONE_BRICKS"
+  ],
+  "اند راد": [
+    "END_ROD"
+  ],
+  "اند پورتال": [
+    "END_PORTAL"
+  ],
+  "اند پورتال فریم": [
+    "END_PORTAL_FRAME"
+  ],
+  "اند گیت وی": [
+    "END_GATEWAY"
+  ],
+  "اندر چست": [
+    "ENDER_CHEST"
+  ],
+  "اندسایت": [
+    "ANDESITE"
+  ],
+  "اندسایت استرز": [
+    "ANDESITE_STAIRS"
+  ],
+  "اندسایت اسلب": [
+    "ANDESITE_SLAB"
+  ],
+  "اندسایت وال": [
+    "ANDESITE_WALL"
+  ],
+  "انول": [
+    "ANVIL"
+  ],
+  "انچنتینگ تیبل": [
+    "ENCHANTING_TABLE"
+  ],
+  "اهن": [
+    "DEEPSLATE_IRON_ORE",
+    "IRON_BLOCK",
+    "IRON_ORE",
+    "RAW_IRON_BLOCK"
+  ],
+  "اوک استرز": [
+    "OAK_STAIRS"
+  ],
+  "اوک اسلب": [
+    "OAK_SLAB"
+  ],
+  "اوک باتن": [
+    "OAK_BUTTON"
+  ],
+  "اوک ترپ دور": [
+    "OAK_TRAPDOOR"
+  ],
+  "اوک دور": [
+    "OAK_DOOR"
+  ],
+  "اوک ساین": [
+    "OAK_SIGN"
+  ],
+  "اوک سپلینگ": [
+    "OAK_SAPLING"
+  ],
+  "اوک فنس": [
+    "OAK_FENCE"
+  ],
+  "اوک فنس گیت": [
+    "OAK_FENCE_GATE"
+  ],
+  "اوک لاگ": [
+    "OAK_LOG"
+  ],
+  "اوک لیوز": [
+    "OAK_LEAVES"
+  ],
+  "اوک هنگینگ ساین": [
+    "OAK_HANGING_SIGN"
+  ],
+  "اوک وال ساین": [
+    "OAK_WALL_SIGN"
+  ],
+  "اوک وال هنگینگ ساین": [
+    "OAK_WALL_HANGING_SIGN"
+  ],
+  "اوک وود": [
+    "OAK_WOOD"
+  ],
+  "اوک پرشر پلیت": [
+    "OAK_PRESSURE_PLATE"
+  ],
+  "اوک پلنکس": [
+    "OAK_PLANKS"
+  ],
+  "اوکر فراگ لایت": [
+    "OCHRE_FROGLIGHT"
+  ],
+  "اژور بلوئت": [
+    "AZURE_BLUET"
+  ],
+  "اکتیویتور ریل": [
+    "ACTIVATOR_RAIL"
+  ],
+  "اکسپوزد چیزلد کاپر": [
+    "EXPOSED_CHISELED_COPPER"
+  ],
+  "اکسپوزد کات کاپر": [
+    "EXPOSED_CUT_COPPER"
+  ],
+  "اکسپوزد کات کاپر استرز": [
+    "EXPOSED_CUT_COPPER_STAIRS"
+  ],
+  "اکسپوزد کات کاپر اسلب": [
+    "EXPOSED_CUT_COPPER_SLAB"
+  ],
+  "اکسپوزد کاپر": [
+    "EXPOSED_COPPER"
+  ],
+  "اکسپوزد کاپر بالب": [
+    "EXPOSED_COPPER_BULB"
+  ],
+  "اکسپوزد کاپر ترپ دور": [
+    "EXPOSED_COPPER_TRAPDOOR"
+  ],
+  "اکسپوزد کاپر دور": [
+    "EXPOSED_COPPER_DOOR"
+  ],
+  "اکسپوزد کاپر گریت": [
+    "EXPOSED_COPPER_GRATE"
+  ],
+  "ایر": [
+    "AIR"
+  ],
+  "اینشنت دبری": [
+    "ANCIENT_DEBRIS"
+  ],
+  "بابل کالم": [
+    "BUBBLE_COLUMN"
+  ],
+  "بابل کورل": [
+    "BUBBLE_CORAL"
+  ],
+  "بابل کورل بلاک": [
+    "BUBBLE_CORAL_BLOCK"
+  ],
+  "بابل کورل فن": [
+    "BUBBLE_CORAL_FAN"
+  ],
+  "بابل کورل وال فن": [
+    "BUBBLE_CORAL_WALL_FAN"
+  ],
+  "بادینگ آمتیست": [
+    "BUDDING_AMETHYST"
+  ],
+  "بازالت": [
+    "BASALT",
+    "POLISHED_BASALT"
+  ],
+  "بامبو": [
+    "BAMBOO"
+  ],
+  "بامبو استرز": [
+    "BAMBOO_STAIRS"
+  ],
+  "بامبو اسلب": [
+    "BAMBOO_SLAB"
+  ],
+  "بامبو باتن": [
+    "BAMBOO_BUTTON"
+  ],
+  "بامبو بلاک": [
+    "BAMBOO_BLOCK"
+  ],
+  "بامبو ترپ دور": [
+    "BAMBOO_TRAPDOOR"
+  ],
+  "بامبو دور": [
+    "BAMBOO_DOOR"
+  ],
+  "بامبو ساین": [
+    "BAMBOO_SIGN"
+  ],
+  "بامبو سپلینگ": [
+    "BAMBOO_SAPLING"
+  ],
+  "بامبو فنس": [
+    "BAMBOO_FENCE"
+  ],
+  "بامبو فنس گیت": [
+    "BAMBOO_FENCE_GATE"
+  ],
+  "بامبو موزاییک": [
+    "BAMBOO_MOSAIC"
+  ],
+  "بامبو موزاییک استرز": [
+    "BAMBOO_MOSAIC_STAIRS"
+  ],
+  "بامبو موزاییک اسلب": [
+    "BAMBOO_MOSAIC_SLAB"
+  ],
+  "بامبو هنگینگ ساین": [
+    "BAMBOO_HANGING_SIGN"
+  ],
+  "بامبو وال ساین": [
+    "BAMBOO_WALL_SIGN"
+  ],
+  "بامبو وال هنگینگ ساین": [
+    "BAMBOO_WALL_HANGING_SIGN"
+  ],
+  "بامبو پرشر پلیت": [
+    "BAMBOO_PRESSURE_PLATE"
+  ],
+  "بامبو پلنکس": [
+    "BAMBOO_PLANKS"
+  ],
+  "بدراک": [
+    "BEDROCK"
+  ],
+  "براون استیند گلس": [
+    "BROWN_STAINED_GLASS"
+  ],
+  "براون استیند گلس پین": [
+    "BROWN_STAINED_GLASS_PANE"
+  ],
+  "براون بد": [
+    "BROWN_BED"
+  ],
+  "براون بنر": [
+    "BROWN_BANNER"
+  ],
+  "براون تراکتوا": [
+    "BROWN_TERRACOTTA"
+  ],
+  "براون شالکر باکس": [
+    "BROWN_SHULKER_BOX"
+  ],
+  "براون ماش روم": [
+    "BROWN_MUSHROOM"
+  ],
+  "براون ماش روم بلاک": [
+    "BROWN_MUSHROOM_BLOCK"
+  ],
+  "براون وال بنر": [
+    "BROWN_WALL_BANNER"
+  ],
+  "براون وول": [
+    "BROWN_WOOL"
+  ],
+  "براون کارپت": [
+    "BROWN_CARPET"
+  ],
+  "براون کانکریت": [
+    "BROWN_CONCRETE"
+  ],
+  "براون کانکریت پاودر": [
+    "BROWN_CONCRETE_POWDER"
+  ],
+  "براون کندل": [
+    "BROWN_CANDLE"
+  ],
+  "براون کندل کیک": [
+    "BROWN_CANDLE_CAKE"
+  ],
+  "براون گلیزد تراکتوا": [
+    "BROWN_GLAZED_TERRACOTTA"
+  ],
+  "برف": [
+    "SNOW_BLOCK"
+  ],
+  "برل": [
+    "BARREL"
+  ],
+  "بروئینگ استند": [
+    "BREWING_STAND"
+  ],
+  "برچ استرز": [
+    "BIRCH_STAIRS"
+  ],
+  "برچ اسلب": [
+    "BIRCH_SLAB"
+  ],
+  "برچ باتن": [
+    "BIRCH_BUTTON"
+  ],
+  "برچ ترپ دور": [
+    "BIRCH_TRAPDOOR"
+  ],
+  "برچ دور": [
+    "BIRCH_DOOR"
+  ],
+  "برچ ساین": [
+    "BIRCH_SIGN"
+  ],
+  "برچ سپلینگ": [
+    "BIRCH_SAPLING"
+  ],
+  "برچ فنس": [
+    "BIRCH_FENCE"
+  ],
+  "برچ فنس گیت": [
+    "BIRCH_FENCE_GATE"
+  ],
+  "برچ لاگ": [
+    "BIRCH_LOG"
+  ],
+  "برچ لیوز": [
+    "BIRCH_LEAVES"
+  ],
+  "برچ هنگینگ ساین": [
+    "BIRCH_HANGING_SIGN"
+  ],
+  "برچ وال ساین": [
+    "BIRCH_WALL_SIGN"
+  ],
+  "برچ وال هنگینگ ساین": [
+    "BIRCH_WALL_HANGING_SIGN"
+  ],
+  "برچ وود": [
+    "BIRCH_WOOD"
+  ],
+  "برچ پرشر پلیت": [
+    "BIRCH_PRESSURE_PLATE"
+  ],
+  "برچ پلنکس": [
+    "BIRCH_PLANKS"
+  ],
+  "برگ": [
+    "OAK_LEAVES"
   ],
   "برگ درخت": [
     "OAK_LEAVES"
   ],
-  "leaf": [
-    "OAK_LEAVES"
+  "بریر": [
+    "BARRIER"
   ],
-  "leaves": [
-    "OAK_LEAVES"
+  "برین کورل": [
+    "BRAIN_CORAL"
   ],
-  "پلانک": [
-    "OAK_PLANKS"
+  "برین کورل بلاک": [
+    "BRAIN_CORAL_BLOCK"
   ],
-  "plank": [
-    "OAK_PLANKS"
+  "برین کورل فن": [
+    "BRAIN_CORAL_FAN"
   ],
-  "planks": [
-    "OAK_PLANKS"
+  "برین کورل وال فن": [
+    "BRAIN_CORAL_WALL_FAN"
+  ],
+  "بریک استرز": [
+    "BRICK_STAIRS"
+  ],
+  "بریک اسلب": [
+    "BRICK_SLAB"
+  ],
+  "بریک وال": [
+    "BRICK_WALL"
+  ],
+  "بریکس": [
+    "BRICKS"
+  ],
+  "بل": [
+    "BELL"
+  ],
+  "بلست فرنس": [
+    "BLAST_FURNACE"
+  ],
+  "بلو آیس": [
+    "BLUE_ICE"
+  ],
+  "بلو استیند گلس": [
+    "BLUE_STAINED_GLASS"
+  ],
+  "بلو استیند گلس پین": [
+    "BLUE_STAINED_GLASS_PANE"
+  ],
+  "بلو اورکید": [
+    "BLUE_ORCHID"
+  ],
+  "بلو بد": [
+    "BLUE_BED"
+  ],
+  "بلو بنر": [
+    "BLUE_BANNER"
+  ],
+  "بلو تراکتوا": [
+    "BLUE_TERRACOTTA"
+  ],
+  "بلو شالکر باکس": [
+    "BLUE_SHULKER_BOX"
+  ],
+  "بلو وال بنر": [
+    "BLUE_WALL_BANNER"
+  ],
+  "بلو وول": [
+    "BLUE_WOOL"
+  ],
+  "بلو کارپت": [
+    "BLUE_CARPET"
+  ],
+  "بلو کانکریت": [
+    "BLUE_CONCRETE"
+  ],
+  "بلو کانکریت پاودر": [
+    "BLUE_CONCRETE_POWDER"
+  ],
+  "بلو کندل": [
+    "BLUE_CANDLE"
+  ],
+  "بلو کندل کیک": [
+    "BLUE_CANDLE_CAKE"
+  ],
+  "بلو گلیزد تراکتوا": [
+    "BLUE_GLAZED_TERRACOTTA"
+  ],
+  "بلوک سنگ": [
+    "STONE"
+  ],
+  "بلک استون": [
+    "BLACKSTONE"
+  ],
+  "بلک استون استرز": [
+    "BLACKSTONE_STAIRS"
+  ],
+  "بلک استون اسلب": [
+    "BLACKSTONE_SLAB"
+  ],
+  "بلک استون وال": [
+    "BLACKSTONE_WALL"
+  ],
+  "بلک استیند گلس": [
+    "BLACK_STAINED_GLASS"
+  ],
+  "بلک استیند گلس پین": [
+    "BLACK_STAINED_GLASS_PANE"
+  ],
+  "بلک بد": [
+    "BLACK_BED"
+  ],
+  "بلک بنر": [
+    "BLACK_BANNER"
+  ],
+  "بلک تراکتوا": [
+    "BLACK_TERRACOTTA"
+  ],
+  "بلک شالکر باکس": [
+    "BLACK_SHULKER_BOX"
+  ],
+  "بلک وال بنر": [
+    "BLACK_WALL_BANNER"
+  ],
+  "بلک وول": [
+    "BLACK_WOOL"
+  ],
+  "بلک کارپت": [
+    "BLACK_CARPET"
+  ],
+  "بلک کانکریت": [
+    "BLACK_CONCRETE"
+  ],
+  "بلک کانکریت پاودر": [
+    "BLACK_CONCRETE_POWDER"
+  ],
+  "بلک کندل": [
+    "BLACK_CANDLE"
+  ],
+  "بلک کندل کیک": [
+    "BLACK_CANDLE_CAKE"
+  ],
+  "بلک گلیزد تراکتوا": [
+    "BLACK_GLAZED_TERRACOTTA"
+  ],
+  "بون بلاک": [
+    "BONE_BLOCK"
+  ],
+  "بوک شلف": [
+    "BOOKSHELF"
+  ],
+  "بی نست": [
+    "BEE_NEST"
+  ],
+  "بی هایو": [
+    "BEEHIVE"
+  ],
+  "بیترودز": [
+    "BEETROOTS"
+  ],
+  "بیکن": [
+    "BEACON"
+  ],
+  "بیگ دریپ لیف": [
+    "BIG_DRIPLEAF"
+  ],
+  "بیگ دریپ لیف استم": [
+    "BIG_DRIPLEAF_STEM"
+  ],
+  "تارگت": [
+    "TARGET"
+  ],
+  "تاف": [
+    "TUFF"
+  ],
+  "تاف استرز": [
+    "TUFF_STAIRS"
+  ],
+  "تاف اسلب": [
+    "TUFF_SLAB"
+  ],
+  "تاف بریک استرز": [
+    "TUFF_BRICK_STAIRS"
+  ],
+  "تاف بریک اسلب": [
+    "TUFF_BRICK_SLAB"
+  ],
+  "تاف بریک وال": [
+    "TUFF_BRICK_WALL"
+  ],
+  "تاف بریکس": [
+    "TUFF_BRICKS"
+  ],
+  "تاف وال": [
+    "TUFF_WALL"
+  ],
+  "تال سی گرس": [
+    "TALL_SEAGRASS"
+  ],
+  "تال گرس": [
+    "TALL_GRASS"
+  ],
+  "تراکتوا": [
+    "TERRACOTTA"
+  ],
+  "ترتل اگ": [
+    "TURTLE_EGG"
+  ],
+  "ترپت چست": [
+    "TRAPPED_CHEST"
+  ],
+  "تریپ وایر": [
+    "TRIPWIRE"
+  ],
+  "تریپ وایر هوک": [
+    "TRIPWIRE_HOOK"
+  ],
+  "توئیستینگ واینز": [
+    "TWISTING_VINES"
+  ],
+  "توئیستینگ واینز پلنت": [
+    "TWISTING_VINES_PLANT"
+  ],
+  "تورچ": [
+    "TORCH"
+  ],
+  "تورچ فلاور": [
+    "TORCHFLOWER"
+  ],
+  "تورچ فلاور کراپ": [
+    "TORCHFLOWER_CROP"
+  ],
+  "تی ان تی": [
+    "TNT"
+  ],
+  "تینتد گلس": [
+    "TINTED_GLASS"
+  ],
+  "تیوب کورل": [
+    "TUBE_CORAL"
+  ],
+  "تیوب کورل بلاک": [
+    "TUBE_CORAL_BLOCK"
+  ],
+  "تیوب کورل فن": [
+    "TUBE_CORAL_FAN"
+  ],
+  "تیوب کورل وال فن": [
+    "TUBE_CORAL_WALL_FAN"
+  ],
+  "جانگل استرز": [
+    "JUNGLE_STAIRS"
+  ],
+  "جانگل اسلب": [
+    "JUNGLE_SLAB"
+  ],
+  "جانگل باتن": [
+    "JUNGLE_BUTTON"
+  ],
+  "جانگل ترپ دور": [
+    "JUNGLE_TRAPDOOR"
+  ],
+  "جانگل دور": [
+    "JUNGLE_DOOR"
+  ],
+  "جانگل ساین": [
+    "JUNGLE_SIGN"
+  ],
+  "جانگل سپلینگ": [
+    "JUNGLE_SAPLING"
+  ],
+  "جانگل فنس": [
+    "JUNGLE_FENCE"
+  ],
+  "جانگل فنس گیت": [
+    "JUNGLE_FENCE_GATE"
+  ],
+  "جانگل لاگ": [
+    "JUNGLE_LOG"
+  ],
+  "جانگل لیوز": [
+    "JUNGLE_LEAVES"
+  ],
+  "جانگل هنگینگ ساین": [
+    "JUNGLE_HANGING_SIGN"
+  ],
+  "جانگل وال ساین": [
+    "JUNGLE_WALL_SIGN"
+  ],
+  "جانگل وال هنگینگ ساین": [
+    "JUNGLE_WALL_HANGING_SIGN"
+  ],
+  "جانگل وود": [
+    "JUNGLE_WOOD"
+  ],
+  "جانگل پرشر پلیت": [
+    "JUNGLE_PRESSURE_PLATE"
+  ],
+  "جانگل پلنکس": [
+    "JUNGLE_PLANKS"
+  ],
+  "جوک باکس": [
+    "JUKEBOX"
+  ],
+  "جک او لنترن": [
+    "JACK_O_LANTERN"
+  ],
+  "جیگسا": [
+    "JIGSAW"
+  ],
+  "خاک": [
+    "DIRT"
+  ],
+  "خاک رس": [
+    "CLAY"
+  ],
+  "خاک رو": [
+    "DIRT"
+  ],
+  "خاک ها": [
+    "DIRT"
+  ],
+  "خاکا": [
+    "DIRT"
+  ],
+  "خاکارو": [
+    "DIRT"
+  ],
+  "خاکه": [
+    "DIRT"
+  ],
+  "خاکها": [
+    "DIRT"
+  ],
+  "خاکو": [
+    "DIRT"
+  ],
+  "دارک اوک استرز": [
+    "DARK_OAK_STAIRS"
+  ],
+  "دارک اوک اسلب": [
+    "DARK_OAK_SLAB"
+  ],
+  "دارک اوک باتن": [
+    "DARK_OAK_BUTTON"
+  ],
+  "دارک اوک ترپ دور": [
+    "DARK_OAK_TRAPDOOR"
+  ],
+  "دارک اوک دور": [
+    "DARK_OAK_DOOR"
+  ],
+  "دارک اوک ساین": [
+    "DARK_OAK_SIGN"
+  ],
+  "دارک اوک سپلینگ": [
+    "DARK_OAK_SAPLING"
+  ],
+  "دارک اوک فنس": [
+    "DARK_OAK_FENCE"
+  ],
+  "دارک اوک فنس گیت": [
+    "DARK_OAK_FENCE_GATE"
+  ],
+  "دارک اوک لاگ": [
+    "DARK_OAK_LOG"
+  ],
+  "دارک اوک لیوز": [
+    "DARK_OAK_LEAVES"
+  ],
+  "دارک اوک هنگینگ ساین": [
+    "DARK_OAK_HANGING_SIGN"
+  ],
+  "دارک اوک وال ساین": [
+    "DARK_OAK_WALL_SIGN"
+  ],
+  "دارک اوک وال هنگینگ ساین": [
+    "DARK_OAK_WALL_HANGING_SIGN"
+  ],
+  "دارک اوک وود": [
+    "DARK_OAK_WOOD"
+  ],
+  "دارک اوک پرشر پلیت": [
+    "DARK_OAK_PRESSURE_PLATE"
+  ],
+  "دارک اوک پلنکس": [
+    "DARK_OAK_PLANKS"
+  ],
+  "دارک پریزمرین": [
+    "DARK_PRISMARINE"
+  ],
+  "دارک پریزمرین استرز": [
+    "DARK_PRISMARINE_STAIRS"
+  ],
+  "دارک پریزمرین اسلب": [
+    "DARK_PRISMARINE_SLAB"
+  ],
+  "دایرت": [
+    "DIRT"
+  ],
+  "دایمند": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "دایمند اور": [
+    "DIAMOND_ORE"
+  ],
+  "دایمند بلاک": [
+    "DIAMOND_BLOCK"
+  ],
+  "دایموند": [
+    "*DIAMOND_FAMILY*"
+  ],
+  "دایورایت": [
+    "DIORITE"
+  ],
+  "دایورایت استرز": [
+    "DIORITE_STAIRS"
+  ],
+  "دایورایت اسلب": [
+    "DIORITE_SLAB"
+  ],
+  "دایورایت وال": [
+    "DIORITE_WALL"
+  ],
+  "دد بابل کورل": [
+    "DEAD_BUBBLE_CORAL"
+  ],
+  "دد بابل کورل بلاک": [
+    "DEAD_BUBBLE_CORAL_BLOCK"
+  ],
+  "دد بابل کورل فن": [
+    "DEAD_BUBBLE_CORAL_FAN"
+  ],
+  "دد بابل کورل وال فن": [
+    "DEAD_BUBBLE_CORAL_WALL_FAN"
+  ],
+  "دد برین کورل": [
+    "DEAD_BRAIN_CORAL"
+  ],
+  "دد برین کورل بلاک": [
+    "DEAD_BRAIN_CORAL_BLOCK"
+  ],
+  "دد برین کورل فن": [
+    "DEAD_BRAIN_CORAL_FAN"
+  ],
+  "دد برین کورل وال فن": [
+    "DEAD_BRAIN_CORAL_WALL_FAN"
+  ],
+  "دد بوش": [
+    "DEAD_BUSH"
+  ],
+  "دد تیوب کورل": [
+    "DEAD_TUBE_CORAL"
+  ],
+  "دد تیوب کورل بلاک": [
+    "DEAD_TUBE_CORAL_BLOCK"
+  ],
+  "دد تیوب کورل فن": [
+    "DEAD_TUBE_CORAL_FAN"
+  ],
+  "دد تیوب کورل وال فن": [
+    "DEAD_TUBE_CORAL_WALL_FAN"
+  ],
+  "دد فایر کورل": [
+    "DEAD_FIRE_CORAL"
+  ],
+  "دد فایر کورل بلاک": [
+    "DEAD_FIRE_CORAL_BLOCK"
+  ],
+  "دد فایر کورل فن": [
+    "DEAD_FIRE_CORAL_FAN"
+  ],
+  "دد فایر کورل وال فن": [
+    "DEAD_FIRE_CORAL_WALL_FAN"
+  ],
+  "دد هورن کورل": [
+    "DEAD_HORN_CORAL"
+  ],
+  "دد هورن کورل بلاک": [
+    "DEAD_HORN_CORAL_BLOCK"
+  ],
+  "دد هورن کورل فن": [
+    "DEAD_HORN_CORAL_FAN"
+  ],
+  "دد هورن کورل وال فن": [
+    "DEAD_HORN_CORAL_WALL_FAN"
+  ],
+  "دراپر": [
+    "DROPPER"
+  ],
+  "دراگن اگ": [
+    "DRAGON_EGG"
+  ],
+  "دراگن هد": [
+    "DRAGON_HEAD"
+  ],
+  "دراگن وال هد": [
+    "DRAGON_WALL_HEAD"
+  ],
+  "دراید کلپ بلاک": [
+    "DRIED_KELP_BLOCK"
+  ],
+  "درت": [
+    "DIRT"
+  ],
+  "درت پث": [
+    "DIRT_PATH"
+  ],
+  "درخت": [
+    "OAK_LOG"
+  ],
+  "دریپ استون": [
+    "DRIPSTONE_BLOCK"
+  ],
+  "دریپ استون بلاک": [
+    "DRIPSTONE_BLOCK"
+  ],
+  "دمجد انول": [
+    "DAMAGED_ANVIL"
+  ],
+  "دندلاین": [
+    "DANDELION"
+  ],
+  "دکوریتد پات": [
+    "DECORATED_POT"
+  ],
+  "دی لایت دیتکتر": [
+    "DAYLIGHT_DETECTOR"
+  ],
+  "دیتکتر ریل": [
+    "DETECTOR_RAIL"
+  ],
+  "دیسپنسر": [
+    "DISPENSER"
+  ],
+  "دیوریت": [
+    "DIORITE"
+  ],
+  "دیپ اسلیت": [
+    "DEEPSLATE"
+  ],
+  "دیپ اسلیت آیرن اور": [
+    "DEEPSLATE_IRON_ORE"
+  ],
+  "دیپ اسلیت امرالد اور": [
+    "DEEPSLATE_EMERALD_ORE"
+  ],
+  "دیپ اسلیت بریک استرز": [
+    "DEEPSLATE_BRICK_STAIRS"
+  ],
+  "دیپ اسلیت بریک اسلب": [
+    "DEEPSLATE_BRICK_SLAB"
+  ],
+  "دیپ اسلیت بریک وال": [
+    "DEEPSLATE_BRICK_WALL"
+  ],
+  "دیپ اسلیت بریکس": [
+    "DEEPSLATE_BRICKS"
+  ],
+  "دیپ اسلیت تایل استرز": [
+    "DEEPSLATE_TILE_STAIRS"
+  ],
+  "دیپ اسلیت تایل اسلب": [
+    "DEEPSLATE_TILE_SLAB"
+  ],
+  "دیپ اسلیت تایل وال": [
+    "DEEPSLATE_TILE_WALL"
+  ],
+  "دیپ اسلیت تایلز": [
+    "DEEPSLATE_TILES"
+  ],
+  "دیپ اسلیت دایمند اور": [
+    "DEEPSLATE_DIAMOND_ORE"
+  ],
+  "دیپ اسلیت رداستون اور": [
+    "DEEPSLATE_REDSTONE_ORE"
+  ],
+  "دیپ اسلیت لپیس اور": [
+    "DEEPSLATE_LAPIS_ORE"
+  ],
+  "دیپ اسلیت کاپر اور": [
+    "DEEPSLATE_COPPER_ORE"
+  ],
+  "دیپ اسلیت کول اور": [
+    "DEEPSLATE_COAL_ORE"
+  ],
+  "دیپ اسلیت گولد اور": [
+    "DEEPSLATE_GOLD_ORE"
+  ],
+  "ذغال": [
+    "COAL_BLOCK",
+    "COAL_ORE",
+    "DEEPSLATE_COAL_ORE"
+  ],
+  "راو آیرن بلاک": [
+    "RAW_IRON_BLOCK"
+  ],
+  "راو کاپر بلاک": [
+    "RAW_COPPER_BLOCK"
+  ],
+  "راو گولد بلاک": [
+    "RAW_GOLD_BLOCK"
+  ],
+  "رد استیند گلس": [
+    "RED_STAINED_GLASS"
+  ],
+  "رد استیند گلس پین": [
+    "RED_STAINED_GLASS_PANE"
+  ],
+  "رد بد": [
+    "RED_BED"
+  ],
+  "رد بنر": [
+    "RED_BANNER"
+  ],
+  "رد تراکتوا": [
+    "RED_TERRACOTTA"
+  ],
+  "رد تولیپ": [
+    "RED_TULIP"
+  ],
+  "رد سند": [
+    "RED_SAND"
+  ],
+  "رد سندستون": [
+    "RED_SANDSTONE"
+  ],
+  "رد سندستون استرز": [
+    "RED_SANDSTONE_STAIRS"
+  ],
+  "رد سندستون اسلب": [
+    "RED_SANDSTONE_SLAB"
+  ],
+  "رد سندستون وال": [
+    "RED_SANDSTONE_WALL"
+  ],
+  "رد شالکر باکس": [
+    "RED_SHULKER_BOX"
+  ],
+  "رد ماش روم": [
+    "RED_MUSHROOM"
+  ],
+  "رد ماش روم بلاک": [
+    "RED_MUSHROOM_BLOCK"
+  ],
+  "رد نتر بریک": [
+    "RED_NETHER_BRICKS"
+  ],
+  "رد نذر بریک استرز": [
+    "RED_NETHER_BRICK_STAIRS"
+  ],
+  "رد نذر بریک اسلب": [
+    "RED_NETHER_BRICK_SLAB"
+  ],
+  "رد نذر بریک وال": [
+    "RED_NETHER_BRICK_WALL"
+  ],
+  "رد نذر بریکس": [
+    "RED_NETHER_BRICKS"
+  ],
+  "رد وال بنر": [
+    "RED_WALL_BANNER"
+  ],
+  "رد وول": [
+    "RED_WOOL"
+  ],
+  "رد کارپت": [
+    "RED_CARPET"
+  ],
+  "رد کانکریت": [
+    "RED_CONCRETE"
+  ],
+  "رد کانکریت پاودر": [
+    "RED_CONCRETE_POWDER"
+  ],
+  "رد کندل": [
+    "RED_CANDLE"
+  ],
+  "رد کندل کیک": [
+    "RED_CANDLE_CAKE"
+  ],
+  "رد گلیزد تراکتوا": [
+    "RED_GLAZED_TERRACOTTA"
+  ],
+  "رداستون": [
+    "DEEPSLATE_REDSTONE_ORE",
+    "REDSTONE_BLOCK",
+    "REDSTONE_ORE"
+  ],
+  "رداستون اور": [
+    "REDSTONE_ORE"
+  ],
+  "رداستون بلاک": [
+    "REDSTONE_BLOCK"
+  ],
+  "رداستون تورچ": [
+    "REDSTONE_TORCH"
+  ],
+  "رداستون لمپ": [
+    "REDSTONE_LAMP"
+  ],
+  "رداستون وال تورچ": [
+    "REDSTONE_WALL_TORCH"
+  ],
+  "رداستون وایر": [
+    "REDSTONE_WIRE"
+  ],
+  "روتد درت": [
+    "ROOTED_DIRT"
+  ],
+  "روز بوش": [
+    "ROSE_BUSH"
+  ],
+  "ریسپان انکر": [
+    "RESPAWN_ANCHOR"
+  ],
+  "ریل": [
+    "RAIL"
+  ],
+  "رینفورست دیپ اسلیت": [
+    "REINFORCED_DEEPSLATE"
+  ],
+  "ریپیتر": [
+    "REPEATER"
+  ],
+  "ریپیتینگ کامند بلاک": [
+    "REPEATING_COMMAND_BLOCK"
+  ],
+  "ریگ": [
+    "GRAVEL"
+  ],
+  "زامبی هد": [
+    "ZOMBIE_HEAD"
+  ],
+  "زامبی وال هد": [
+    "ZOMBIE_WALL_HEAD"
+  ],
+  "زغال": [
+    "COAL_BLOCK",
+    "COAL_ORE",
+    "DEEPSLATE_COAL_ORE"
+  ],
+  "زمرد": [
+    "DEEPSLATE_EMERALD_ORE",
+    "EMERALD_BLOCK",
+    "EMERALD_ORE"
+  ],
+  "سان فلاور": [
+    "SUNFLOWER"
+  ],
+  "ساین استیند گلس": [
+    "CYAN_STAINED_GLASS"
+  ],
+  "ساین استیند گلس پین": [
+    "CYAN_STAINED_GLASS_PANE"
+  ],
+  "ساین بد": [
+    "CYAN_BED"
+  ],
+  "ساین بنر": [
+    "CYAN_BANNER"
+  ],
+  "ساین تراکتوا": [
+    "CYAN_TERRACOTTA"
+  ],
+  "ساین شالکر باکس": [
+    "CYAN_SHULKER_BOX"
+  ],
+  "ساین وال بنر": [
+    "CYAN_WALL_BANNER"
+  ],
+  "ساین وول": [
+    "CYAN_WOOL"
+  ],
+  "ساین کارپت": [
+    "CYAN_CARPET"
+  ],
+  "ساین کانکریت": [
+    "CYAN_CONCRETE"
+  ],
+  "ساین کانکریت پاودر": [
+    "CYAN_CONCRETE_POWDER"
+  ],
+  "ساین کندل": [
+    "CYAN_CANDLE"
+  ],
+  "ساین کندل کیک": [
+    "CYAN_CANDLE_CAKE"
+  ],
+  "ساین گلیزد تراکتوا": [
+    "CYAN_GLAZED_TERRACOTTA"
+  ],
+  "سسپیشس سند": [
+    "SUSPICIOUS_SAND"
+  ],
+  "سسپیشس گرول": [
+    "SUSPICIOUS_GRAVEL"
+  ],
+  "سند": [
+    "SAND"
+  ],
+  "سندستون": [
+    "SANDSTONE"
+  ],
+  "سندستون استرز": [
+    "SANDSTONE_STAIRS"
+  ],
+  "سندستون اسلب": [
+    "SANDSTONE_SLAB"
+  ],
+  "سندستون وال": [
+    "SANDSTONE_WALL"
+  ],
+  "سنگ": [
+    "STONE"
+  ],
+  "سنگ آجری": [
+    "STONE_BRICKS"
+  ],
+  "سنگ رو": [
+    "STONE"
+  ],
+  "سنگ عمیق": [
+    "DEEPSLATE"
+  ],
+  "سنگ معمولی": [
+    "STONE"
+  ],
+  "سنگ ها": [
+    "STONE"
+  ],
+  "سنگ پایان": [
+    "END_STONE"
+  ],
+  "سنگا": [
+    "STONE"
+  ],
+  "سنگارو": [
+    "STONE"
+  ],
+  "سنگرا": [
+    "STONE"
+  ],
+  "سنگه": [
+    "STONE"
+  ],
+  "سنگها": [
+    "STONE"
+  ],
+  "سنگو": [
+    "STONE"
+  ],
+  "سول تورچ": [
+    "SOUL_TORCH"
+  ],
+  "سول سند": [
+    "SOUL_SAND"
+  ],
+  "سول سویل": [
+    "SOUL_SOIL"
+  ],
+  "سول فایر": [
+    "SOUL_FIRE"
+  ],
+  "سول لنترن": [
+    "SOUL_LANTERN"
+  ],
+  "سول وال تورچ": [
+    "SOUL_WALL_TORCH"
+  ],
+  "سول کمپ فایر": [
+    "SOUL_CAMPFIRE"
+  ],
+  "سویت بری بوش": [
+    "SWEET_BERRY_BUSH"
+  ],
+  "سی لنترن": [
+    "SEA_LANTERN"
+  ],
+  "سی پیکل": [
+    "SEA_PICKLE"
+  ],
+  "سی گرس": [
+    "SEAGRASS"
+  ],
+  "شالکر باکس": [
+    "SHULKER_BOX"
+  ],
+  "شروم لایت": [
+    "SHROOMLIGHT"
+  ],
+  "شن": [
+    "SAND"
+  ],
+  "شورت گرس": [
+    "SHORT_GRASS"
+  ],
+  "شوگر کین": [
+    "SUGAR_CANE"
+  ],
+  "شیشه": [
+    "GLASS"
+  ],
+  "طلا": [
+    "DEEPSLATE_GOLD_ORE",
+    "GOLD_BLOCK",
+    "GOLD_ORE",
+    "RAW_GOLD_BLOCK"
+  ],
+  "علف": [
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "فارم لند": [
+    "FARMLAND"
+  ],
+  "فایر": [
+    "FIRE"
+  ],
+  "فایر کورل": [
+    "FIRE_CORAL"
+  ],
+  "فایر کورل بلاک": [
+    "FIRE_CORAL_BLOCK"
+  ],
+  "فایر کورل فن": [
+    "FIRE_CORAL_FAN"
+  ],
+  "فایر کورل وال فن": [
+    "FIRE_CORAL_WALL_FAN"
+  ],
+  "فراستد آیس": [
+    "FROSTED_ICE"
+  ],
+  "فراگ اسپان": [
+    "FROGSPAWN"
+  ],
+  "فرن": [
+    "FERN"
+  ],
+  "فرنس": [
+    "FURNACE"
+  ],
+  "فلاور پات": [
+    "FLOWER_POT"
+  ],
+  "فلاورینگ آزالیا": [
+    "FLOWERING_AZALEA"
+  ],
+  "فلاورینگ آزالیا لیوز": [
+    "FLOWERING_AZALEA_LEAVES"
+  ],
+  "فلچینگ تیبل": [
+    "FLETCHING_TABLE"
+  ],
+  "قلوه سنگ": [
+    "COBBLESTONE"
+  ],
+  "لارج آمتیست باد": [
+    "LARGE_AMETHYST_BUD"
+  ],
+  "لارج فرن": [
+    "LARGE_FERN"
+  ],
+  "لاوا": [
+    "LAVA"
+  ],
+  "لاوا کالدرن": [
+    "LAVA_CAULDRON"
   ],
   "لاگ": [
     "OAK_LOG"
   ],
-  "log": [
-    "OAK_LOG"
+  "لای لک": [
+    "LILAC"
   ],
-  "logs": [
-    "OAK_LOG"
+  "لایت": [
+    "LIGHT"
+  ],
+  "لایت بلو استیند گلس": [
+    "LIGHT_BLUE_STAINED_GLASS"
+  ],
+  "لایت بلو استیند گلس پین": [
+    "LIGHT_BLUE_STAINED_GLASS_PANE"
+  ],
+  "لایت بلو بد": [
+    "LIGHT_BLUE_BED"
+  ],
+  "لایت بلو بنر": [
+    "LIGHT_BLUE_BANNER"
+  ],
+  "لایت بلو تراکتوا": [
+    "LIGHT_BLUE_TERRACOTTA"
+  ],
+  "لایت بلو شالکر باکس": [
+    "LIGHT_BLUE_SHULKER_BOX"
+  ],
+  "لایت بلو وال بنر": [
+    "LIGHT_BLUE_WALL_BANNER"
+  ],
+  "لایت بلو وول": [
+    "LIGHT_BLUE_WOOL"
+  ],
+  "لایت بلو کارپت": [
+    "LIGHT_BLUE_CARPET"
+  ],
+  "لایت بلو کانکریت": [
+    "LIGHT_BLUE_CONCRETE"
+  ],
+  "لایت بلو کانکریت پاودر": [
+    "LIGHT_BLUE_CONCRETE_POWDER"
+  ],
+  "لایت بلو کندل": [
+    "LIGHT_BLUE_CANDLE"
+  ],
+  "لایت بلو کندل کیک": [
+    "LIGHT_BLUE_CANDLE_CAKE"
+  ],
+  "لایت بلو گلیزد تراکتوا": [
+    "LIGHT_BLUE_GLAZED_TERRACOTTA"
+  ],
+  "لایت ویتد پرشر پلیت": [
+    "LIGHT_WEIGHTED_PRESSURE_PLATE"
+  ],
+  "لایت گری استیند گلس": [
+    "LIGHT_GRAY_STAINED_GLASS"
+  ],
+  "لایت گری استیند گلس پین": [
+    "LIGHT_GRAY_STAINED_GLASS_PANE"
+  ],
+  "لایت گری بد": [
+    "LIGHT_GRAY_BED"
+  ],
+  "لایت گری بنر": [
+    "LIGHT_GRAY_BANNER"
+  ],
+  "لایت گری تراکتوا": [
+    "LIGHT_GRAY_TERRACOTTA"
+  ],
+  "لایت گری شالکر باکس": [
+    "LIGHT_GRAY_SHULKER_BOX"
+  ],
+  "لایت گری وال بنر": [
+    "LIGHT_GRAY_WALL_BANNER"
+  ],
+  "لایت گری وول": [
+    "LIGHT_GRAY_WOOL"
+  ],
+  "لایت گری کارپت": [
+    "LIGHT_GRAY_CARPET"
+  ],
+  "لایت گری کانکریت": [
+    "LIGHT_GRAY_CONCRETE"
+  ],
+  "لایت گری کانکریت پاودر": [
+    "LIGHT_GRAY_CONCRETE_POWDER"
+  ],
+  "لایت گری کندل": [
+    "LIGHT_GRAY_CANDLE"
+  ],
+  "لایت گری کندل کیک": [
+    "LIGHT_GRAY_CANDLE_CAKE"
+  ],
+  "لایت گری گلیزد تراکتوا": [
+    "LIGHT_GRAY_GLAZED_TERRACOTTA"
+  ],
+  "لایتنینگ راد": [
+    "LIGHTNING_ROD"
+  ],
+  "لایم استیند گلس": [
+    "LIME_STAINED_GLASS"
+  ],
+  "لایم استیند گلس پین": [
+    "LIME_STAINED_GLASS_PANE"
+  ],
+  "لایم بد": [
+    "LIME_BED"
+  ],
+  "لایم بنر": [
+    "LIME_BANNER"
+  ],
+  "لایم تراکتوا": [
+    "LIME_TERRACOTTA"
+  ],
+  "لایم شالکر باکس": [
+    "LIME_SHULKER_BOX"
+  ],
+  "لایم وال بنر": [
+    "LIME_WALL_BANNER"
+  ],
+  "لایم وول": [
+    "LIME_WOOL"
+  ],
+  "لایم کارپت": [
+    "LIME_CARPET"
+  ],
+  "لایم کانکریت": [
+    "LIME_CONCRETE"
+  ],
+  "لایم کانکریت پاودر": [
+    "LIME_CONCRETE_POWDER"
+  ],
+  "لایم کندل": [
+    "LIME_CANDLE"
+  ],
+  "لایم کندل کیک": [
+    "LIME_CANDLE_CAKE"
+  ],
+  "لایم گلیزد تراکتوا": [
+    "LIME_GLAZED_TERRACOTTA"
+  ],
+  "لدر": [
+    "LADDER"
+  ],
+  "لنترن": [
+    "LANTERN"
+  ],
+  "لودستون": [
+    "LODESTONE"
+  ],
+  "لور": [
+    "LEVER"
+  ],
+  "لوم": [
+    "LOOM"
+  ],
+  "لپیس اور": [
+    "LAPIS_ORE"
+  ],
+  "لپیس بلاک": [
+    "LAPIS_BLOCK"
+  ],
+  "لکترن": [
+    "LECTERN"
+  ],
+  "لیلی آو ذ ولی": [
+    "LILY_OF_THE_VALLEY"
+  ],
+  "لیلی پد": [
+    "LILY_PAD"
+  ],
+  "ماد": [
+    "MUD"
+  ],
+  "ماد بریکس": [
+    "MUD_BRICKS"
+  ],
+  "مادی منگروو روتس": [
+    "MUDDY_MANGROVE_ROOTS"
+  ],
+  "ماس استون بریک": [
+    "MOSSY_STONE_BRICKS"
+  ],
+  "ماس بلاک": [
+    "MOSS_BLOCK"
+  ],
+  "ماس کارپت": [
+    "MOSS_CARPET"
+  ],
+  "ماسه": [
+    "SAND"
+  ],
+  "ماسی استون بریک استرز": [
+    "MOSSY_STONE_BRICK_STAIRS"
+  ],
+  "ماسی استون بریک اسلب": [
+    "MOSSY_STONE_BRICK_SLAB"
+  ],
+  "ماسی استون بریک وال": [
+    "MOSSY_STONE_BRICK_WALL"
+  ],
+  "ماسی استون بریکس": [
+    "MOSSY_STONE_BRICKS"
+  ],
+  "ماسی کابل استون استرز": [
+    "MOSSY_COBBLESTONE_STAIRS"
+  ],
+  "ماسی کابل استون اسلب": [
+    "MOSSY_COBBLESTONE_SLAB"
+  ],
+  "ماسی کابل استون وال": [
+    "MOSSY_COBBLESTONE_WALL"
+  ],
+  "ماش روم استم": [
+    "MUSHROOM_STEM"
+  ],
+  "ماگما": [
+    "MAGMA_BLOCK"
+  ],
+  "مایسلیوم": [
+    "MYCELIUM"
+  ],
+  "مجنتا استیند گلس": [
+    "MAGENTA_STAINED_GLASS"
+  ],
+  "مجنتا استیند گلس پین": [
+    "MAGENTA_STAINED_GLASS_PANE"
+  ],
+  "مجنتا بد": [
+    "MAGENTA_BED"
+  ],
+  "مجنتا بنر": [
+    "MAGENTA_BANNER"
+  ],
+  "مجنتا تراکتوا": [
+    "MAGENTA_TERRACOTTA"
+  ],
+  "مجنتا شالکر باکس": [
+    "MAGENTA_SHULKER_BOX"
+  ],
+  "مجنتا وال بنر": [
+    "MAGENTA_WALL_BANNER"
+  ],
+  "مجنتا وول": [
+    "MAGENTA_WOOL"
+  ],
+  "مجنتا کارپت": [
+    "MAGENTA_CARPET"
+  ],
+  "مجنتا کانکریت": [
+    "MAGENTA_CONCRETE"
+  ],
+  "مجنتا کانکریت پاودر": [
+    "MAGENTA_CONCRETE_POWDER"
+  ],
+  "مجنتا کندل": [
+    "MAGENTA_CANDLE"
+  ],
+  "مجنتا کندل کیک": [
+    "MAGENTA_CANDLE_CAKE"
+  ],
+  "مجنتا گلیزد تراکتوا": [
+    "MAGENTA_GLAZED_TERRACOTTA"
+  ],
+  "مس": [
+    "COPPER_BLOCK",
+    "COPPER_ORE",
+    "DEEPSLATE_COPPER_ORE",
+    "RAW_COPPER_BLOCK"
+  ],
+  "ملن": [
+    "MELON"
+  ],
+  "ملن استم": [
+    "MELON_STEM"
+  ],
+  "منگروو استرز": [
+    "MANGROVE_STAIRS"
+  ],
+  "منگروو اسلب": [
+    "MANGROVE_SLAB"
+  ],
+  "منگروو باتن": [
+    "MANGROVE_BUTTON"
+  ],
+  "منگروو ترپ دور": [
+    "MANGROVE_TRAPDOOR"
+  ],
+  "منگروو دور": [
+    "MANGROVE_DOOR"
+  ],
+  "منگروو روتس": [
+    "MANGROVE_ROOTS"
+  ],
+  "منگروو ساین": [
+    "MANGROVE_SIGN"
+  ],
+  "منگروو فنس": [
+    "MANGROVE_FENCE"
+  ],
+  "منگروو فنس گیت": [
+    "MANGROVE_FENCE_GATE"
+  ],
+  "منگروو لاگ": [
+    "MANGROVE_LOG"
+  ],
+  "منگروو لیوز": [
+    "MANGROVE_LEAVES"
+  ],
+  "منگروو هنگینگ ساین": [
+    "MANGROVE_HANGING_SIGN"
+  ],
+  "منگروو وال ساین": [
+    "MANGROVE_WALL_SIGN"
+  ],
+  "منگروو وال هنگینگ ساین": [
+    "MANGROVE_WALL_HANGING_SIGN"
+  ],
+  "منگروو وود": [
+    "MANGROVE_WOOD"
+  ],
+  "منگروو پراپاگیول": [
+    "MANGROVE_PROPAGULE"
+  ],
+  "منگروو پرشر پلیت": [
+    "MANGROVE_PRESSURE_PLATE"
+  ],
+  "منگروو پلنکس": [
+    "MANGROVE_PLANKS"
+  ],
+  "مووینگ پیستن": [
+    "MOVING_PISTON"
+  ],
+  "مگما": [
+    "MAGMA_BLOCK"
+  ],
+  "مگما بلاک": [
+    "MAGMA_BLOCK"
+  ],
+  "میدیم آمتیست باد": [
+    "MEDIUM_AMETHYST_BUD"
+  ],
+  "نتر بریک": [
+    "NETHER_BRICKS"
+  ],
+  "نذر اسپراوتس": [
+    "NETHER_SPROUTS"
+  ],
+  "نذر بریک استرز": [
+    "NETHER_BRICK_STAIRS"
+  ],
+  "نذر بریک اسلب": [
+    "NETHER_BRICK_SLAB"
+  ],
+  "نذر بریک وال": [
+    "NETHER_BRICK_WALL"
+  ],
+  "نذر بریکس": [
+    "NETHER_BRICKS"
+  ],
+  "نذر وارت": [
+    "NETHER_WART"
+  ],
+  "نذر وارت بلاک": [
+    "NETHER_WART_BLOCK"
+  ],
+  "نذر پورتال": [
+    "NETHER_PORTAL"
+  ],
+  "نذر کوارتز اور": [
+    "NETHER_QUARTZ_ORE"
+  ],
+  "نذر گولد اور": [
+    "NETHER_GOLD_ORE"
+  ],
+  "نذرایت بلاک": [
+    "NETHERITE_BLOCK"
+  ],
+  "نذررک": [
+    "NETHERRACK"
+  ],
+  "نوت بلاک": [
+    "NOTE_BLOCK"
+  ],
+  "هانی بلاک": [
+    "HONEY_BLOCK"
+  ],
+  "هانی کامب بلاک": [
+    "HONEYCOMB_BLOCK"
+  ],
+  "هاپر": [
+    "HOPPER"
+  ],
+  "هنگینگ روتس": [
+    "HANGING_ROOTS"
+  ],
+  "هورن کورل": [
+    "HORN_CORAL"
+  ],
+  "هورن کورل بلاک": [
+    "HORN_CORAL_BLOCK"
+  ],
+  "هورن کورل فن": [
+    "HORN_CORAL_FAN"
+  ],
+  "هورن کورل وال فن": [
+    "HORN_CORAL_WALL_FAN"
+  ],
+  "هوی ویتد پرشر پلیت": [
+    "HEAVY_WEIGHTED_PRESSURE_PLATE"
+  ],
+  "هی بلاک": [
+    "HAY_BLOCK"
+  ],
+  "واتر": [
+    "WATER"
+  ],
+  "واتر کالدرن": [
+    "WATER_CAULDRON"
+  ],
+  "وارپت استرز": [
+    "WARPED_STAIRS"
+  ],
+  "وارپت استم": [
+    "WARPED_STEM"
+  ],
+  "وارپت اسلب": [
+    "WARPED_SLAB"
+  ],
+  "وارپت باتن": [
+    "WARPED_BUTTON"
+  ],
+  "وارپت ترپ دور": [
+    "WARPED_TRAPDOOR"
+  ],
+  "وارپت دور": [
+    "WARPED_DOOR"
+  ],
+  "وارپت روتس": [
+    "WARPED_ROOTS"
+  ],
+  "وارپت ساین": [
+    "WARPED_SIGN"
+  ],
+  "وارپت فانگس": [
+    "WARPED_FUNGUS"
+  ],
+  "وارپت فنس": [
+    "WARPED_FENCE"
+  ],
+  "وارپت فنس گیت": [
+    "WARPED_FENCE_GATE"
+  ],
+  "وارپت نایلیوم": [
+    "WARPED_NYLIUM"
+  ],
+  "وارپت هایفی": [
+    "WARPED_HYPHAE"
+  ],
+  "وارپت هنگینگ ساین": [
+    "WARPED_HANGING_SIGN"
+  ],
+  "وارپت وارت بلاک": [
+    "WARPED_WART_BLOCK"
+  ],
+  "وارپت وال ساین": [
+    "WARPED_WALL_SIGN"
+  ],
+  "وارپت وال هنگینگ ساین": [
+    "WARPED_WALL_HANGING_SIGN"
+  ],
+  "وارپت پرشر پلیت": [
+    "WARPED_PRESSURE_PLATE"
+  ],
+  "وارپت پلنکس": [
+    "WARPED_PLANKS"
+  ],
+  "وال تورچ": [
+    "WALL_TORCH"
+  ],
+  "وایت استیند گلس": [
+    "WHITE_STAINED_GLASS"
+  ],
+  "وایت استیند گلس پین": [
+    "WHITE_STAINED_GLASS_PANE"
+  ],
+  "وایت بد": [
+    "WHITE_BED"
+  ],
+  "وایت بنر": [
+    "WHITE_BANNER"
+  ],
+  "وایت تراکتوا": [
+    "WHITE_TERRACOTTA"
+  ],
+  "وایت تولیپ": [
+    "WHITE_TULIP"
+  ],
+  "وایت شالکر باکس": [
+    "WHITE_SHULKER_BOX"
+  ],
+  "وایت وال بنر": [
+    "WHITE_WALL_BANNER"
+  ],
+  "وایت وول": [
+    "WHITE_WOOL"
+  ],
+  "وایت کارپت": [
+    "WHITE_CARPET"
+  ],
+  "وایت کانکریت": [
+    "WHITE_CONCRETE"
+  ],
+  "وایت کانکریت پاودر": [
+    "WHITE_CONCRETE_POWDER"
+  ],
+  "وایت کندل": [
+    "WHITE_CANDLE"
+  ],
+  "وایت کندل کیک": [
+    "WHITE_CANDLE_CAKE"
+  ],
+  "وایت گلیزد تراکتوا": [
+    "WHITE_GLAZED_TERRACOTTA"
+  ],
+  "واین": [
+    "VINE"
+  ],
+  "وت اسپانج": [
+    "WET_SPONGE"
+  ],
+  "وذرد چیزلد کاپر": [
+    "WEATHERED_CHISELED_COPPER"
+  ],
+  "وذرد کات کاپر": [
+    "WEATHERED_CUT_COPPER"
+  ],
+  "وذرد کات کاپر استرز": [
+    "WEATHERED_CUT_COPPER_STAIRS"
+  ],
+  "وذرد کات کاپر اسلب": [
+    "WEATHERED_CUT_COPPER_SLAB"
+  ],
+  "وذرد کاپر": [
+    "WEATHERED_COPPER"
+  ],
+  "وذرد کاپر بالب": [
+    "WEATHERED_COPPER_BULB"
+  ],
+  "وذرد کاپر ترپ دور": [
+    "WEATHERED_COPPER_TRAPDOOR"
+  ],
+  "وذرد کاپر دور": [
+    "WEATHERED_COPPER_DOOR"
+  ],
+  "وذرد کاپر گریت": [
+    "WEATHERED_COPPER_GRATE"
+  ],
+  "وردنت فراگ لایت": [
+    "VERDANT_FROGLIGHT"
+  ],
+  "وکست آکسیدایزد چیزلد کاپر": [
+    "WAXED_OXIDIZED_CHISELED_COPPER"
+  ],
+  "وکست آکسیدایزد کات کاپر": [
+    "WAXED_OXIDIZED_CUT_COPPER"
+  ],
+  "وکست آکسیدایزد کات کاپر استرز": [
+    "WAXED_OXIDIZED_CUT_COPPER_STAIRS"
+  ],
+  "وکست آکسیدایزد کات کاپر اسلب": [
+    "WAXED_OXIDIZED_CUT_COPPER_SLAB"
+  ],
+  "وکست آکسیدایزد کاپر": [
+    "WAXED_OXIDIZED_COPPER"
+  ],
+  "وکست آکسیدایزد کاپر بالب": [
+    "WAXED_OXIDIZED_COPPER_BULB"
+  ],
+  "وکست آکسیدایزد کاپر بلاک": [
+    "WAXED_OXIDIZED_COPPER_BLOCK"
+  ],
+  "وکست آکسیدایزد کاپر ترپ دور": [
+    "WAXED_OXIDIZED_COPPER_TRAPDOOR"
+  ],
+  "وکست آکسیدایزد کاپر دور": [
+    "WAXED_OXIDIZED_COPPER_DOOR"
+  ],
+  "وکست آکسیدایزد کاپر گریت": [
+    "WAXED_OXIDIZED_COPPER_GRATE"
+  ],
+  "وکست اکسپوزد چیزلد کاپر": [
+    "WAXED_EXPOSED_CHISELED_COPPER"
+  ],
+  "وکست اکسپوزد کات کاپر": [
+    "WAXED_EXPOSED_CUT_COPPER"
+  ],
+  "وکست اکسپوزد کات کاپر استرز": [
+    "WAXED_EXPOSED_CUT_COPPER_STAIRS"
+  ],
+  "وکست اکسپوزد کات کاپر اسلب": [
+    "WAXED_EXPOSED_CUT_COPPER_SLAB"
+  ],
+  "وکست اکسپوزد کاپر": [
+    "WAXED_EXPOSED_COPPER"
+  ],
+  "وکست اکسپوزد کاپر بالب": [
+    "WAXED_EXPOSED_COPPER_BULB"
+  ],
+  "وکست اکسپوزد کاپر بلاک": [
+    "WAXED_EXPOSED_COPPER_BLOCK"
+  ],
+  "وکست اکسپوزد کاپر ترپ دور": [
+    "WAXED_EXPOSED_COPPER_TRAPDOOR"
+  ],
+  "وکست اکسپوزد کاپر دور": [
+    "WAXED_EXPOSED_COPPER_DOOR"
+  ],
+  "وکست اکسپوزد کاپر گریت": [
+    "WAXED_EXPOSED_COPPER_GRATE"
+  ],
+  "وکست وذرد چیزلد کاپر": [
+    "WAXED_WEATHERED_CHISELED_COPPER"
+  ],
+  "وکست وذرد کات کاپر": [
+    "WAXED_WEATHERED_CUT_COPPER"
+  ],
+  "وکست وذرد کات کاپر استرز": [
+    "WAXED_WEATHERED_CUT_COPPER_STAIRS"
+  ],
+  "وکست وذرد کات کاپر اسلب": [
+    "WAXED_WEATHERED_CUT_COPPER_SLAB"
+  ],
+  "وکست وذرد کاپر": [
+    "WAXED_WEATHERED_COPPER"
+  ],
+  "وکست وذرد کاپر بالب": [
+    "WAXED_WEATHERED_COPPER_BULB"
+  ],
+  "وکست وذرد کاپر بلاک": [
+    "WAXED_WEATHERED_COPPER_BLOCK"
+  ],
+  "وکست وذرد کاپر ترپ دور": [
+    "WAXED_WEATHERED_COPPER_TRAPDOOR"
+  ],
+  "وکست وذرد کاپر دور": [
+    "WAXED_WEATHERED_COPPER_DOOR"
+  ],
+  "وکست وذرد کاپر گریت": [
+    "WAXED_WEATHERED_COPPER_GRATE"
+  ],
+  "وکست چیزلد کاپر": [
+    "WAXED_CHISELED_COPPER"
+  ],
+  "وکست کات کاپر": [
+    "WAXED_CUT_COPPER"
+  ],
+  "وکست کات کاپر استرز": [
+    "WAXED_CUT_COPPER_STAIRS"
+  ],
+  "وکست کات کاپر اسلب": [
+    "WAXED_CUT_COPPER_SLAB"
+  ],
+  "وکست کاپر بالب": [
+    "WAXED_COPPER_BULB"
+  ],
+  "وکست کاپر بلاک": [
+    "WAXED_COPPER_BLOCK"
+  ],
+  "وکست کاپر ترپ دور": [
+    "WAXED_COPPER_TRAPDOOR"
+  ],
+  "وکست کاپر دور": [
+    "WAXED_COPPER_DOOR"
+  ],
+  "وکست کاپر گریت": [
+    "WAXED_COPPER_GRATE"
+  ],
+  "ویت": [
+    "WHEAT"
+  ],
+  "وید ایر": [
+    "VOID_AIR"
+  ],
+  "ویذر اسکلتن اسکال": [
+    "WITHER_SKELETON_SKULL"
+  ],
+  "ویذر اسکلتن وال اسکال": [
+    "WITHER_SKELETON_WALL_SKULL"
+  ],
+  "ویذر روز": [
+    "WITHER_ROSE"
+  ],
+  "ویپینگ واینز": [
+    "WEEPING_VINES"
+  ],
+  "ویپینگ واینز پلنت": [
+    "WEEPING_VINES_PLANT"
+  ],
+  "پاتد آرنج تولیپ": [
+    "POTTED_ORANGE_TULIP"
+  ],
+  "پاتد آزالیا بوش": [
+    "POTTED_AZALEA_BUSH"
+  ],
+  "پاتد آلیوم": [
+    "POTTED_ALLIUM"
+  ],
+  "پاتد آکاسیا سپلینگ": [
+    "POTTED_ACACIA_SAPLING"
+  ],
+  "پاتد آکس آی دیزی": [
+    "POTTED_OXEYE_DAISY"
+  ],
+  "پاتد اسپروس سپلینگ": [
+    "POTTED_SPRUCE_SAPLING"
+  ],
+  "پاتد اوک سپلینگ": [
+    "POTTED_OAK_SAPLING"
+  ],
+  "پاتد اژور بلوئت": [
+    "POTTED_AZURE_BLUET"
+  ],
+  "پاتد بامبو": [
+    "POTTED_BAMBOO"
+  ],
+  "پاتد براون ماش روم": [
+    "POTTED_BROWN_MUSHROOM"
+  ],
+  "پاتد برچ سپلینگ": [
+    "POTTED_BIRCH_SAPLING"
+  ],
+  "پاتد بلو اورکید": [
+    "POTTED_BLUE_ORCHID"
+  ],
+  "پاتد تورچ فلاور": [
+    "POTTED_TORCHFLOWER"
+  ],
+  "پاتد جانگل سپلینگ": [
+    "POTTED_JUNGLE_SAPLING"
+  ],
+  "پاتد دارک اوک سپلینگ": [
+    "POTTED_DARK_OAK_SAPLING"
+  ],
+  "پاتد دد بوش": [
+    "POTTED_DEAD_BUSH"
+  ],
+  "پاتد دندلاین": [
+    "POTTED_DANDELION"
+  ],
+  "پاتد رد تولیپ": [
+    "POTTED_RED_TULIP"
+  ],
+  "پاتد رد ماش روم": [
+    "POTTED_RED_MUSHROOM"
+  ],
+  "پاتد فرن": [
+    "POTTED_FERN"
+  ],
+  "پاتد فلاورینگ آزالیا بوش": [
+    "POTTED_FLOWERING_AZALEA_BUSH"
+  ],
+  "پاتد لیلی آو ذ ولی": [
+    "POTTED_LILY_OF_THE_VALLEY"
+  ],
+  "پاتد منگروو پراپاگیول": [
+    "POTTED_MANGROVE_PROPAGULE"
+  ],
+  "پاتد وارپت روتس": [
+    "POTTED_WARPED_ROOTS"
+  ],
+  "پاتد وارپت فانگس": [
+    "POTTED_WARPED_FUNGUS"
+  ],
+  "پاتد وایت تولیپ": [
+    "POTTED_WHITE_TULIP"
+  ],
+  "پاتد ویذر روز": [
+    "POTTED_WITHER_ROSE"
+  ],
+  "پاتد پاپی": [
+    "POTTED_POPPY"
+  ],
+  "پاتد پینک تولیپ": [
+    "POTTED_PINK_TULIP"
+  ],
+  "پاتد چری سپلینگ": [
+    "POTTED_CHERRY_SAPLING"
+  ],
+  "پاتد کریمسن روتس": [
+    "POTTED_CRIMSON_ROOTS"
+  ],
+  "پاتد کریمسن فانگس": [
+    "POTTED_CRIMSON_FUNGUS"
+  ],
+  "پاتد کورن فلاور": [
+    "POTTED_CORNFLOWER"
+  ],
+  "پاتد ککتس": [
+    "POTTED_CACTUS"
+  ],
+  "پادزول": [
+    "PODZOL"
+  ],
+  "پالیشد اندسایت": [
+    "POLISHED_ANDESITE"
+  ],
+  "پالیشد اندسایت استرز": [
+    "POLISHED_ANDESITE_STAIRS"
+  ],
+  "پالیشد اندسایت اسلب": [
+    "POLISHED_ANDESITE_SLAB"
+  ],
+  "پالیشد بازالت": [
+    "POLISHED_BASALT"
+  ],
+  "پالیشد بلک استون": [
+    "POLISHED_BLACKSTONE"
+  ],
+  "پالیشد بلک استون استرز": [
+    "POLISHED_BLACKSTONE_STAIRS"
+  ],
+  "پالیشد بلک استون اسلب": [
+    "POLISHED_BLACKSTONE_SLAB"
+  ],
+  "پالیشد بلک استون باتن": [
+    "POLISHED_BLACKSTONE_BUTTON"
+  ],
+  "پالیشد بلک استون بریک استرز": [
+    "POLISHED_BLACKSTONE_BRICK_STAIRS"
+  ],
+  "پالیشد بلک استون بریک اسلب": [
+    "POLISHED_BLACKSTONE_BRICK_SLAB"
+  ],
+  "پالیشد بلک استون بریک وال": [
+    "POLISHED_BLACKSTONE_BRICK_WALL"
+  ],
+  "پالیشد بلک استون بریکس": [
+    "POLISHED_BLACKSTONE_BRICKS"
+  ],
+  "پالیشد بلک استون وال": [
+    "POLISHED_BLACKSTONE_WALL"
+  ],
+  "پالیشد بلک استون پرشر پلیت": [
+    "POLISHED_BLACKSTONE_PRESSURE_PLATE"
+  ],
+  "پالیشد تاف": [
+    "POLISHED_TUFF"
+  ],
+  "پالیشد تاف استرز": [
+    "POLISHED_TUFF_STAIRS"
+  ],
+  "پالیشد تاف اسلب": [
+    "POLISHED_TUFF_SLAB"
+  ],
+  "پالیشد تاف وال": [
+    "POLISHED_TUFF_WALL"
+  ],
+  "پالیشد دایورایت": [
+    "POLISHED_DIORITE"
+  ],
+  "پالیشد دایورایت استرز": [
+    "POLISHED_DIORITE_STAIRS"
+  ],
+  "پالیشد دایورایت اسلب": [
+    "POLISHED_DIORITE_SLAB"
+  ],
+  "پالیشد دیپ اسلیت": [
+    "POLISHED_DEEPSLATE"
+  ],
+  "پالیشد دیپ اسلیت استرز": [
+    "POLISHED_DEEPSLATE_STAIRS"
+  ],
+  "پالیشد دیپ اسلیت اسلب": [
+    "POLISHED_DEEPSLATE_SLAB"
+  ],
+  "پالیشد دیپ اسلیت وال": [
+    "POLISHED_DEEPSLATE_WALL"
+  ],
+  "پالیشد گرنیت": [
+    "POLISHED_GRANITE"
+  ],
+  "پالیشد گرنیت استرز": [
+    "POLISHED_GRANITE_STAIRS"
+  ],
+  "پالیشد گرنیت اسلب": [
+    "POLISHED_GRANITE_SLAB"
+  ],
+  "پامپکین": [
+    "PUMPKIN"
+  ],
+  "پامپکین استم": [
+    "PUMPKIN_STEM"
+  ],
+  "پاودر اسنو": [
+    "POWDER_SNOW"
+  ],
+  "پاودر اسنو کالدرن": [
+    "POWDER_SNOW_CAULDRON"
+  ],
+  "پاورد ریل": [
+    "POWERED_RAIL"
+  ],
+  "پاپی": [
+    "POPPY"
+  ],
+  "پتیتوز": [
+    "POTATOES"
+  ],
+  "پرلسنت فراگ لایت": [
+    "PEARLESCENT_FROGLIGHT"
+  ],
+  "پرپر استرز": [
+    "PURPUR_STAIRS"
+  ],
+  "پرپر اسلب": [
+    "PURPUR_SLAB"
+  ],
+  "پرپر بلاک": [
+    "PURPUR_BLOCK"
+  ],
+  "پرپر وال": [
+    "PURPUR_WALL"
+  ],
+  "پرپر پیلر": [
+    "PURPUR_PILLAR"
+  ],
+  "پرپل استیند گلس": [
+    "PURPLE_STAINED_GLASS"
+  ],
+  "پرپل استیند گلس پین": [
+    "PURPLE_STAINED_GLASS_PANE"
+  ],
+  "پرپل بد": [
+    "PURPLE_BED"
+  ],
+  "پرپل بنر": [
+    "PURPLE_BANNER"
+  ],
+  "پرپل تراکتوا": [
+    "PURPLE_TERRACOTTA"
+  ],
+  "پرپل شالکر باکس": [
+    "PURPLE_SHULKER_BOX"
+  ],
+  "پرپل وال بنر": [
+    "PURPLE_WALL_BANNER"
+  ],
+  "پرپل وول": [
+    "PURPLE_WOOL"
+  ],
+  "پرپل کارپت": [
+    "PURPLE_CARPET"
+  ],
+  "پرپل کانکریت": [
+    "PURPLE_CONCRETE"
+  ],
+  "پرپل کانکریت پاودر": [
+    "PURPLE_CONCRETE_POWDER"
+  ],
+  "پرپل کندل": [
+    "PURPLE_CANDLE"
+  ],
+  "پرپل کندل کیک": [
+    "PURPLE_CANDLE_CAKE"
+  ],
+  "پرپل گلیزد تراکتوا": [
+    "PURPLE_GLAZED_TERRACOTTA"
+  ],
+  "پریزمرین": [
+    "PRISMARINE"
+  ],
+  "پریزمرین استرز": [
+    "PRISMARINE_STAIRS"
+  ],
+  "پریزمرین اسلب": [
+    "PRISMARINE_SLAB"
+  ],
+  "پریزمرین بریک استرز": [
+    "PRISMARINE_BRICK_STAIRS"
+  ],
+  "پریزمرین بریک اسلب": [
+    "PRISMARINE_BRICK_SLAB"
+  ],
+  "پریزمرین بریک وال": [
+    "PRISMARINE_BRICK_WALL"
+  ],
+  "پریزمرین بریکس": [
+    "PRISMARINE_BRICKS"
+  ],
+  "پریزمرین وال": [
+    "PRISMARINE_WALL"
+  ],
+  "پلانک": [
+    "OAK_PLANKS"
+  ],
+  "پلیر هد": [
+    "PLAYER_HEAD"
+  ],
+  "پلیر وال هد": [
+    "PLAYER_WALL_HEAD"
+  ],
+  "پوینتد دریپ استون": [
+    "POINTED_DRIPSTONE"
+  ],
+  "پکت آیس": [
+    "PACKED_ICE"
+  ],
+  "پکت ماد": [
+    "PACKED_MUD"
+  ],
+  "پیستن": [
+    "PISTON"
+  ],
+  "پیستن هد": [
+    "PISTON_HEAD"
+  ],
+  "پینک استیند گلس": [
+    "PINK_STAINED_GLASS"
+  ],
+  "پینک استیند گلس پین": [
+    "PINK_STAINED_GLASS_PANE"
+  ],
+  "پینک بد": [
+    "PINK_BED"
+  ],
+  "پینک بنر": [
+    "PINK_BANNER"
+  ],
+  "پینک تراکتوا": [
+    "PINK_TERRACOTTA"
+  ],
+  "پینک تولیپ": [
+    "PINK_TULIP"
+  ],
+  "پینک شالکر باکس": [
+    "PINK_SHULKER_BOX"
+  ],
+  "پینک وال بنر": [
+    "PINK_WALL_BANNER"
+  ],
+  "پینک وول": [
+    "PINK_WOOL"
+  ],
+  "پینک پتلز": [
+    "PINK_PETALS"
+  ],
+  "پینک کارپت": [
+    "PINK_CARPET"
+  ],
+  "پینک کانکریت": [
+    "PINK_CONCRETE"
+  ],
+  "پینک کانکریت پاودر": [
+    "PINK_CONCRETE_POWDER"
+  ],
+  "پینک کندل": [
+    "PINK_CANDLE"
+  ],
+  "پینک کندل کیک": [
+    "PINK_CANDLE_CAKE"
+  ],
+  "پینک گلیزد تراکتوا": [
+    "PINK_GLAZED_TERRACOTTA"
+  ],
+  "پیونی": [
+    "PEONY"
+  ],
+  "پیچر پلنت": [
+    "PITCHER_PLANT"
+  ],
+  "پیچر کراپ": [
+    "PITCHER_CROP"
+  ],
+  "پیگلین هد": [
+    "PIGLIN_HEAD"
+  ],
+  "پیگلین وال هد": [
+    "PIGLIN_WALL_HEAD"
+  ],
+  "چری استرز": [
+    "CHERRY_STAIRS"
+  ],
+  "چری اسلب": [
+    "CHERRY_SLAB"
+  ],
+  "چری باتن": [
+    "CHERRY_BUTTON"
+  ],
+  "چری ترپ دور": [
+    "CHERRY_TRAPDOOR"
+  ],
+  "چری دور": [
+    "CHERRY_DOOR"
+  ],
+  "چری ساین": [
+    "CHERRY_SIGN"
+  ],
+  "چری سپلینگ": [
+    "CHERRY_SAPLING"
+  ],
+  "چری فنس": [
+    "CHERRY_FENCE"
+  ],
+  "چری فنس گیت": [
+    "CHERRY_FENCE_GATE"
+  ],
+  "چری لاگ": [
+    "CHERRY_LOG"
+  ],
+  "چری لیوز": [
+    "CHERRY_LEAVES"
+  ],
+  "چری هنگینگ ساین": [
+    "CHERRY_HANGING_SIGN"
+  ],
+  "چری وال ساین": [
+    "CHERRY_WALL_SIGN"
+  ],
+  "چری وال هنگینگ ساین": [
+    "CHERRY_WALL_HANGING_SIGN"
+  ],
+  "چری وود": [
+    "CHERRY_WOOD"
+  ],
+  "چری پرشر پلیت": [
+    "CHERRY_PRESSURE_PLATE"
+  ],
+  "چری پلنکس": [
+    "CHERRY_PLANKS"
+  ],
+  "چست": [
+    "CHEST"
+  ],
+  "چمن": [
+    "GRASS_BLOCK",
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "چوب": [
+    "OAK_LOG",
+    "OAK_PLANKS"
+  ],
+  "چوب بلوط": [
+    "OAK_LOG",
+    "OAK_PLANKS"
+  ],
+  "چیزلد استون بریکس": [
+    "CHISELED_STONE_BRICKS"
+  ],
+  "چیزلد بوک شلف": [
+    "CHISELED_BOOKSHELF"
+  ],
+  "چیزلد تاف": [
+    "CHISELED_TUFF"
+  ],
+  "چیزلد تاف بریکس": [
+    "CHISELED_TUFF_BRICKS"
+  ],
+  "چیزلد دیپ اسلیت": [
+    "CHISELED_DEEPSLATE"
+  ],
+  "چیزلد رد سندستون": [
+    "CHISELED_RED_SANDSTONE"
+  ],
+  "چیزلد سندستون": [
+    "CHISELED_SANDSTONE"
+  ],
+  "چیزلد نذر بریکس": [
+    "CHISELED_NETHER_BRICKS"
+  ],
+  "چیزلد پالیشد بلک استون": [
+    "CHISELED_POLISHED_BLACKSTONE"
+  ],
+  "چیزلد کاپر": [
+    "CHISELED_COPPER"
+  ],
+  "چیزلد کوارتز بلاک": [
+    "CHISELED_QUARTZ_BLOCK"
+  ],
+  "چین": [
+    "CHAIN"
+  ],
+  "چین کامند بلاک": [
+    "CHAIN_COMMAND_BLOCK"
+  ],
+  "چیپد انول": [
+    "CHIPPED_ANVIL"
+  ],
+  "کاب وب": [
+    "COBWEB"
+  ],
+  "کابستون": [
+    "COBBLESTONE"
+  ],
+  "کابل استون": [
+    "COBBLESTONE"
+  ],
+  "کابل استون استرز": [
+    "COBBLESTONE_STAIRS"
+  ],
+  "کابل استون اسلب": [
+    "COBBLESTONE_SLAB"
+  ],
+  "کابل استون وال": [
+    "COBBLESTONE_WALL"
+  ],
+  "کابلد دیپ اسلیت": [
+    "COBBLED_DEEPSLATE"
+  ],
+  "کابلد دیپ اسلیت استرز": [
+    "COBBLED_DEEPSLATE_STAIRS"
+  ],
+  "کابلد دیپ اسلیت اسلب": [
+    "COBBLED_DEEPSLATE_SLAB"
+  ],
+  "کابلد دیپ اسلیت وال": [
+    "COBBLED_DEEPSLATE_WALL"
+  ],
+  "کابلی استون": [
+    "COBBLESTONE"
+  ],
+  "کات رد سندستون": [
+    "CUT_RED_SANDSTONE"
+  ],
+  "کات سندستون": [
+    "CUT_SANDSTONE"
+  ],
+  "کات کاپر": [
+    "CUT_COPPER"
+  ],
+  "کات کاپر استرز": [
+    "CUT_COPPER_STAIRS"
+  ],
+  "کات کاپر اسلب": [
+    "CUT_COPPER_SLAB"
+  ],
+  "کارتوگرافی تیبل": [
+    "CARTOGRAPHY_TABLE"
+  ],
+  "کارود پامپکین": [
+    "CARVED_PUMPKIN"
+  ],
+  "کالدرن": [
+    "CAULDRON"
+  ],
+  "کامند بلاک": [
+    "COMMAND_BLOCK"
+  ],
+  "کامپریتر": [
+    "COMPARATOR"
+  ],
+  "کامپوستر": [
+    "COMPOSTER"
+  ],
+  "کان دویت": [
+    "CONDUIT"
+  ],
+  "کاپر اور": [
+    "COPPER_ORE"
+  ],
+  "کاپر بالب": [
+    "COPPER_BULB"
+  ],
+  "کاپر بلاک": [
+    "COPPER_BLOCK"
+  ],
+  "کاپر ترپ دور": [
+    "COPPER_TRAPDOOR"
+  ],
+  "کاپر دور": [
+    "COPPER_DOOR"
+  ],
+  "کاپر گریت": [
+    "COPPER_GRATE"
+  ],
+  "کراکند استون بریک": [
+    "CRACKED_STONE_BRICKS"
+  ],
+  "کرایینگ ابسیدین": [
+    "CRYING_OBSIDIAN"
+  ],
+  "کرتس": [
+    "CARROTS"
+  ],
+  "کرفتینگ تیبل": [
+    "CRAFTING_TABLE"
+  ],
+  "کرکت استون بریکس": [
+    "CRACKED_STONE_BRICKS"
+  ],
+  "کرکت دیپ اسلیت بریکس": [
+    "CRACKED_DEEPSLATE_BRICKS"
+  ],
+  "کرکت دیپ اسلیت تایلز": [
+    "CRACKED_DEEPSLATE_TILES"
+  ],
+  "کرکت نذر بریکس": [
+    "CRACKED_NETHER_BRICKS"
+  ],
+  "کرکت پالیشد بلک استون بریکس": [
+    "CRACKED_POLISHED_BLACKSTONE_BRICKS"
+  ],
+  "کریمسن استرز": [
+    "CRIMSON_STAIRS"
+  ],
+  "کریمسن استم": [
+    "CRIMSON_STEM"
+  ],
+  "کریمسن اسلب": [
+    "CRIMSON_SLAB"
+  ],
+  "کریمسن باتن": [
+    "CRIMSON_BUTTON"
+  ],
+  "کریمسن ترپ دور": [
+    "CRIMSON_TRAPDOOR"
+  ],
+  "کریمسن دور": [
+    "CRIMSON_DOOR"
+  ],
+  "کریمسن روتس": [
+    "CRIMSON_ROOTS"
+  ],
+  "کریمسن ساین": [
+    "CRIMSON_SIGN"
+  ],
+  "کریمسن فانگس": [
+    "CRIMSON_FUNGUS"
+  ],
+  "کریمسن فنس": [
+    "CRIMSON_FENCE"
+  ],
+  "کریمسن فنس گیت": [
+    "CRIMSON_FENCE_GATE"
+  ],
+  "کریمسن نایلیوم": [
+    "CRIMSON_NYLIUM"
+  ],
+  "کریمسن هایفی": [
+    "CRIMSON_HYPHAE"
+  ],
+  "کریمسن هنگینگ ساین": [
+    "CRIMSON_HANGING_SIGN"
+  ],
+  "کریمسن وال ساین": [
+    "CRIMSON_WALL_SIGN"
+  ],
+  "کریمسن وال هنگینگ ساین": [
+    "CRIMSON_WALL_HANGING_SIGN"
+  ],
+  "کریمسن پرشر پلیت": [
+    "CRIMSON_PRESSURE_PLATE"
+  ],
+  "کریمسن پلنکس": [
+    "CRIMSON_PLANKS"
+  ],
+  "کریپر هد": [
+    "CREEPER_HEAD"
+  ],
+  "کریپر وال هد": [
+    "CREEPER_WALL_HEAD"
+  ],
+  "کل سایت": [
+    "CALCITE"
+  ],
+  "کلسیت": [
+    "CALCITE"
+  ],
+  "کلپ": [
+    "KELP"
+  ],
+  "کلپ پلنت": [
+    "KELP_PLANT"
+  ],
+  "کلی": [
+    "CLAY"
+  ],
+  "کلیبریتد اسکالک سنسر": [
+    "CALIBRATED_SCULK_SENSOR"
+  ],
+  "کمپ فایر": [
+    "CAMPFIRE"
+  ],
+  "کندل": [
+    "CANDLE"
+  ],
+  "کندل کیک": [
+    "CANDLE_CAKE"
+  ],
+  "کوارتز": [
+    "NETHER_QUARTZ_ORE",
+    "QUARTZ_BLOCK"
+  ],
+  "کوارتز استرز": [
+    "QUARTZ_STAIRS"
+  ],
+  "کوارتز اسلب": [
+    "QUARTZ_SLAB"
+  ],
+  "کوارتز بریکس": [
+    "QUARTZ_BRICKS"
+  ],
+  "کوارتز بلاک": [
+    "QUARTZ_BLOCK"
+  ],
+  "کوارتز پیلر": [
+    "QUARTZ_PILLAR"
+  ],
+  "کورس درت": [
+    "COARSE_DIRT"
+  ],
+  "کورس فلاور": [
+    "CHORUS_FLOWER"
+  ],
+  "کورس پلنت": [
+    "CHORUS_PLANT"
+  ],
+  "کورن فلاور": [
+    "CORNFLOWER"
+  ],
+  "کول اور": [
+    "COAL_ORE"
+  ],
+  "کول بلاک": [
+    "COAL_BLOCK"
+  ],
+  "کوکوآ": [
+    "COCOA"
+  ],
+  "ککتس": [
+    "CACTUS"
+  ],
+  "کیو ایر": [
+    "CAVE_AIR"
+  ],
+  "کیو واینز": [
+    "CAVE_VINES"
+  ],
+  "کیو واینز پلنت": [
+    "CAVE_VINES_PLANT"
+  ],
+  "کیک": [
+    "CAKE"
+  ],
+  "گراس": [
+    "GRASS_BLOCK",
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "گرانیت": [
+    "GRANITE"
+  ],
+  "گراینداستون": [
+    "GRINDSTONE"
+  ],
+  "گرس": [
+    "GRASS_BLOCK",
+    "SHORT_GRASS",
+    "TALL_GRASS"
+  ],
+  "گرس بلاک": [
+    "GRASS_BLOCK"
+  ],
+  "گرنیت": [
+    "GRANITE"
+  ],
+  "گرنیت استرز": [
+    "GRANITE_STAIRS"
+  ],
+  "گرنیت اسلب": [
+    "GRANITE_SLAB"
+  ],
+  "گرنیت وال": [
+    "GRANITE_WALL"
+  ],
+  "گرول": [
+    "GRAVEL"
+  ],
+  "گری استیند گلس": [
+    "GRAY_STAINED_GLASS"
+  ],
+  "گری استیند گلس پین": [
+    "GRAY_STAINED_GLASS_PANE"
+  ],
+  "گری بد": [
+    "GRAY_BED"
+  ],
+  "گری بنر": [
+    "GRAY_BANNER"
+  ],
+  "گری تراکتوا": [
+    "GRAY_TERRACOTTA"
+  ],
+  "گری شالکر باکس": [
+    "GRAY_SHULKER_BOX"
+  ],
+  "گری وال بنر": [
+    "GRAY_WALL_BANNER"
+  ],
+  "گری وول": [
+    "GRAY_WOOL"
+  ],
+  "گری کارپت": [
+    "GRAY_CARPET"
+  ],
+  "گری کانکریت": [
+    "GRAY_CONCRETE"
+  ],
+  "گری کانکریت پاودر": [
+    "GRAY_CONCRETE_POWDER"
+  ],
+  "گری کندل": [
+    "GRAY_CANDLE"
+  ],
+  "گری کندل کیک": [
+    "GRAY_CANDLE_CAKE"
+  ],
+  "گری گلیزد تراکتوا": [
+    "GRAY_GLAZED_TERRACOTTA"
+  ],
+  "گرین استیند گلس": [
+    "GREEN_STAINED_GLASS"
+  ],
+  "گرین استیند گلس پین": [
+    "GREEN_STAINED_GLASS_PANE"
+  ],
+  "گرین بد": [
+    "GREEN_BED"
+  ],
+  "گرین بنر": [
+    "GREEN_BANNER"
+  ],
+  "گرین تراکتوا": [
+    "GREEN_TERRACOTTA"
+  ],
+  "گرین شالکر باکس": [
+    "GREEN_SHULKER_BOX"
+  ],
+  "گرین وال بنر": [
+    "GREEN_WALL_BANNER"
+  ],
+  "گرین وول": [
+    "GREEN_WOOL"
+  ],
+  "گرین کارپت": [
+    "GREEN_CARPET"
+  ],
+  "گرین کانکریت": [
+    "GREEN_CONCRETE"
+  ],
+  "گرین کانکریت پاودر": [
+    "GREEN_CONCRETE_POWDER"
+  ],
+  "گرین کندل": [
+    "GREEN_CANDLE"
+  ],
+  "گرین کندل کیک": [
+    "GREEN_CANDLE_CAKE"
+  ],
+  "گرین گلیزد تراکتوا": [
+    "GREEN_GLAZED_TERRACOTTA"
+  ],
+  "گل رس": [
+    "CLAY"
+  ],
+  "گلاس": [
+    "GLASS"
+  ],
+  "گلس": [
+    "GLASS"
+  ],
+  "گلس پین": [
+    "GLASS_PANE"
+  ],
+  "گلو استون": [
+    "GLOWSTONE"
+  ],
+  "گلو لایکن": [
+    "GLOW_LICHEN"
+  ],
+  "گلوستون": [
+    "GLOWSTONE"
+  ],
+  "گولد اور": [
+    "GOLD_ORE"
+  ],
+  "گولد بلاک": [
+    "GOLD_BLOCK"
+  ],
+  "گیلدد بلک استون": [
+    "GILDED_BLACKSTONE"
+  ],
+  "یخ": [
+    "ICE"
+  ],
+  "یخ آبی": [
+    "BLUE_ICE"
+  ],
+  "یخ فشرده": [
+    "PACKED_ICE"
+  ],
+  "یلو استیند گلس": [
+    "YELLOW_STAINED_GLASS"
+  ],
+  "یلو استیند گلس پین": [
+    "YELLOW_STAINED_GLASS_PANE"
+  ],
+  "یلو بد": [
+    "YELLOW_BED"
+  ],
+  "یلو بنر": [
+    "YELLOW_BANNER"
+  ],
+  "یلو تراکتوا": [
+    "YELLOW_TERRACOTTA"
+  ],
+  "یلو شالکر باکس": [
+    "YELLOW_SHULKER_BOX"
+  ],
+  "یلو وال بنر": [
+    "YELLOW_WALL_BANNER"
+  ],
+  "یلو وول": [
+    "YELLOW_WOOL"
+  ],
+  "یلو کارپت": [
+    "YELLOW_CARPET"
+  ],
+  "یلو کانکریت": [
+    "YELLOW_CONCRETE"
+  ],
+  "یلو کانکریت پاودر": [
+    "YELLOW_CONCRETE_POWDER"
+  ],
+  "یلو کندل": [
+    "YELLOW_CANDLE"
+  ],
+  "یلو کندل کیک": [
+    "YELLOW_CANDLE_CAKE"
+  ],
+  "یلو گلیزد تراکتوا": [
+    "YELLOW_GLAZED_TERRACOTTA"
   ]
 }

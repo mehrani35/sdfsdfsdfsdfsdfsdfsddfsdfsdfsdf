@@ -404,14 +404,17 @@ export function compileMatcher(materials, aliases = defaultAliases) {
     return wordDiff || b.phrase.length - a.phrase.length;
   });
   const singleWordAliases = new Set(entries.filter(entry => entry.phrase.split(' ').length === 1).map(entry => entry.phrase));
-  return { allowed, entries, singleWordAliases };
+  const knownPhraseTokens = new Set(entries.flatMap(entry => entry.phrase.split(' ')));
+  return { allowed, entries, singleWordAliases, knownPhraseTokens };
 }
 
 const PERSIAN_SUFFIXES = ['هاش', 'های', 'ها', 'ارو', 'ام', 'یم', 'مان', 'تان', 'شان', 'رو', 'را', 'و', 'م', 'ه'];
 const LATIN_SUFFIXES = ['aro', 'aro', 'ro', 'ra', 'am', 'em', 'ha', 'haa', 's', 'es', 'e', 'o'];
 
-function canonicalizeToken(token, knownSingleWordAliases) {
-  if (knownSingleWordAliases.has(token)) return token;
+function canonicalizeToken(token, knownSingleWordAliases, knownPhraseTokens) {
+  // Never strip a suffix from a token that is itself part of a known block name.
+  // This protects words such as "بلو" (blue), "گلو" (glow), and "vines".
+  if (knownSingleWordAliases.has(token) || knownPhraseTokens.has(token)) return token;
   const suffixes = /[\u0600-\u06FF]/u.test(token) ? PERSIAN_SUFFIXES : LATIN_SUFFIXES;
   for (const suffix of suffixes) {
     if (token.length <= suffix.length + 1 || !token.endsWith(suffix)) continue;
@@ -424,7 +427,7 @@ function canonicalizeToken(token, knownSingleWordAliases) {
 export function findMatches(transcript, matcher) {
   const normalized = normalizeText(transcript);
   if (!normalized) return [];
-  const tokens = normalized.split(' ').map(token => canonicalizeToken(token, matcher.singleWordAliases));
+  const tokens = normalized.split(' ').map(token => canonicalizeToken(token, matcher.singleWordAliases, matcher.knownPhraseTokens));
   const occupied = new Set();
   const matched = new Set();
 

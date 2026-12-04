@@ -1,67 +1,31 @@
-# ChunkVoice AI v0.4.0 — سرویس AI روی Railway
+# ChunkVoice AI Gateway v0.5.0
 
-## اصلاح مهم خطای نسخه 0.3.0
+## چه چیزی اضافه شد؟
 
-در نسخه قبلی، `PlayerVoiceSession.onTranscript()` به `this.owner.pluginSocket` دسترسی داشت، در حالی که `PlayerVoiceSession` فیلد `pluginSocket` دارد و اصلاً `owner` ندارد. همین باعث `TypeError` و Crash شدن Node بعد از اولین متن Gemini می‌شد. در v0.4.0 این ارجاع اصلاح شده و `safeSend` نیز برای WebSocket بسته/خالی مقاوم‌تر است.
+فایل `minecraft-blocks-1.20.4-fa.txt` همان واژه‌نامه ارسالی شماست. از آن ۱۰۴۲ نام Material یکتا استخراج و به `block-aliases.json` اضافه شده است. بنابراین مرحله تطبیق متن خروجی Gemini هر نام فارسی داخل فایل را به شناسه دقیق Minecraft وصل می‌کند.
 
-## تغییرات v0.4.0
+نام انگلیسی تمام شناسه‌ها نیز به شکل خودکار از `MATERIAL_ID` به عبارت انگلیسی با فاصله تبدیل و match می‌شود؛ برای نمونه `polished tuff stairs` و `tuff_brick_wall`.
 
-- رفع Crash مربوط به `this.owner.pluginSocket`.
-- متن‌های interim همچنان برای نمایش زنده ارسال می‌شوند، اما فقط متن نهایی Gemini می‌تواند عملیات حذف بلاک را فعال کند؛ این کار جلوی حذف ناشی از حدس موقت ASR مثل تبدیل اشتباه یک تکه جمله به `stone` را می‌گیرد.
-- ارسال نام بازیکن و متن جمله همراه رخداد `block_hit`.
-- شناسایی تمام Materialهای بلاکی‌ای که پلاگین Paper 1.20.4 به Gateway می‌فرستد: نام انگلیسی هر Material به‌صورت خودکار از شناسه Bukkit ساخته می‌شود.
-- تولید alias فارسی و فینگلیش برای ترکیب‌هایی که اجزای آن‌ها در فرهنگ داخلی وجود دارد، همراه aliasهای دستی در `block-aliases.json`.
-- پوشش اضافه برای Tuff، Polished Tuff، Chiseled Tuff، Tuff Bricks، Mud، Mud Bricks، انواع Copper و Deepslate.
-- واژه‌نامه Gemini متعادل‌تر شده تا بیش از حد روی Stone متمرکز نباشد.
-- ۲۲ تست matcher برای انگلیسی، فارسی، فینگلیش، Tuff و نمونه‌های منفی.
+## Deploy در Railway
 
-## Deploy روی Railway
+۱. این ZIP را Extract کنید.
+۲. محتویات پوشه `ChunkVoiceAI-Railway-v0.5.0` را جایگزین سورس قبلی در Repository متصل به Railway کنید.
+۳. Commit و Push کنید تا Railway Deploy جدید را انجام دهد.
+۴. در Variables همان چهار `GEMINI_API_KEY_1..4`، `PLUGIN_SHARED_SECRET`، `GEMINI_MODEL`، `GEMINI_LANGUAGE_CODES` و سایر تنظیمات فعلی را نگه دارید.
+۵. پس از Deploy، در Logs باید نسخه `0.5.0` را در خط start و تعداد کلیدهای Gemini را ببینید.
 
-1. فایل ZIP را Extract کن.
-2. محتویات پوشه `ChunkVoiceAI-Railway-v0.4.0` را جایگزین سورس Repository متصل به Railway کن.
-3. Commit و Push انجام بده تا Railway Deploy کند.
-4. متغیرهای فعلی را حفظ کن:
+**نیازی به تغییر JAR یا نصب مجدد پلاگین Paper نیست.** پلاگین از قبل فهرست Materialهای موجود در سرور را به Gateway می‌فرستد؛ این نسخه فقط نام‌های فارسی را به همان Materialها متصل می‌کند.
 
-```env
-PORT=8080
-WS_PATH=/voice
-PLUGIN_SHARED_SECRET=همان_رمز_مشترک_فعلی
-GEMINI_API_KEY_1=
-GEMINI_API_KEY_2=
-GEMINI_API_KEY_3=
-GEMINI_API_KEY_4=
-GEMINI_MODEL=models/gemini-3.5-transcribe-live
-GEMINI_LANGUAGE_CODES=fa-IR,en-US
-GEMINI_VAD_SILENCE_MS=280
-MAX_VOICE_SESSIONS=12
-LOG_TRANSCRIPTS=false
-```
+## تست
 
-کلیدهای Gemini و `PLUGIN_SHARED_SECRET` را در چت یا Repository عمومی قرار نده.
-
-## تست محلی Gateway
-
-با Node.js 20 یا جدیدتر:
+نیازمندی: Node.js 20 یا بالاتر. در پوشه پروژه اجرا کنید:
 
 ```bash
-npm install
 npm test
-npm start
 ```
 
-## افزودن نام فارسی یا فینگلیش یک بلاک خاص
+تست پوشش، هر ۱۰۴۲ نام فارسی و هر ۱۰۴۲ شناسه انگلیسی را جداگانه بررسی می‌کند.
 
-فایل `block-aliases.json` را ویرایش کن. قالب آن یک JSON object است که کلید، شکل گفتاری و مقدار، شناسه Materialهای Bukkit است. نمونه:
+## محدودیت مهم تشخیص گفتار
 
-```json
-{
-  "اسم فارسی یا فینگلیش": ["TUFF"],
-  "شکل گفتاری دیگر": ["POLISHED_TUFF", "TUFF_BRICKS"]
-}
-```
-
-شناسه‌ها باید دقیقاً نام Material در Bukkit باشند. نام انگلیسی تمام Materialهای بلاکی بدون این فایل هم به‌صورت خودکار پوشش داده می‌شود.
-
-## محدودیت دقت گفتار
-
-تشخیص گفتار فارسی/فینگلیش به خروجی Gemini وابسته است. واژه‌نامه و matcher، متن تشخیص‌داده‌شده را به Material تبدیل می‌کنند؛ آن‌ها نمی‌توانند اشتباه خود مدل گفتار را به‌طور قطعی اصلاح کنند. در v0.4.0 فقط متن نهایی برای حذف استفاده می‌شود تا حدس‌های موقت سبب حذف اشتباه نشوند.
+این واژه‌نامه مرحله تطبیق متن را کامل می‌کند. خود مدل تشخیص گفتار ممکن است بعضی واژه‌های نادر را نادرست بشنود؛ هیچ واژه‌نامه متنی نمی‌تواند خروجی ASR را صددرصد تضمین کند. سقف custom vocabulary مدل رعایت می‌شود و کل ۱۰۴۲ واژه به‌صورت اجباری به Gemini ارسال نمی‌شود.
